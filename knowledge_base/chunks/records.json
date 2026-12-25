@@ -11,7 +11,7 @@
     "defect": "V01 划痕",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-02",
@@ -25,7 +25,7 @@
     "defect": "V02 裂纹／破损",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-03",
@@ -39,7 +39,7 @@
     "defect": "V03 污渍",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-04",
@@ -53,7 +53,7 @@
     "defect": "V04 叶轮不良",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-05",
@@ -67,7 +67,7 @@
     "defect": "U01 未知外观",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-06",
@@ -81,7 +81,7 @@
     "defect": "M01 孔径偏差／刀具磨损",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-07",
@@ -95,7 +95,7 @@
     "defect": "M02 孔距偏移／夹具松动",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-08",
@@ -109,7 +109,7 @@
     "defect": "M03 翘曲／冷却不均",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-09",
@@ -123,7 +123,7 @@
     "defect": "M04 长宽偏差／收缩",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-10",
@@ -137,7 +137,7 @@
     "defect": "A01 异响／摩擦",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-11",
@@ -151,7 +151,7 @@
     "defect": "A02 频响偏移／装配松动",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-12",
@@ -165,7 +165,7 @@
     "defect": "A03 失真／振膜受损",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-13",
@@ -179,7 +179,7 @@
     "defect": "A04 水泵异常／失衡嫌疑",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-14",
@@ -193,7 +193,7 @@
     "defect": "1 open 断路",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-15",
@@ -207,7 +207,7 @@
     "defect": "2 short 短路",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-16",
@@ -221,7 +221,7 @@
     "defect": "3 mousebite 缺口",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-17",
@@ -235,7 +235,7 @@
     "defect": "4 spur 毛刺",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-18",
@@ -249,7 +249,7 @@
     "defect": "5 copper 多余铜",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-19",
@@ -263,7 +263,7 @@
     "defect": "6 pin-hole 针孔",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-20",
@@ -277,7 +277,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-21",
@@ -291,7 +291,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-22",
@@ -305,7 +305,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-23",
@@ -319,7 +319,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-24",
@@ -333,7 +333,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-25",
@@ -347,7 +347,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "B-26",
@@ -361,7 +361,7 @@
     "defect": "约束",
     "standard": "工单教学资料，未经生产签发",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "V-27",
@@ -375,7 +375,7 @@
     "defect": "D03 铸件分类阈值",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "V-28",
@@ -389,7 +389,7 @@
     "defect": "精密测量闭区间",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "M-29",
@@ -403,7 +403,7 @@
     "defect": "卡片长边参考值",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "M-30",
@@ -417,21 +417,21 @@
     "defect": "实拍尺寸教学公差与测量限制",
     "standard": "项目验证口径，仅供教学",
     "tolerance": "±0.10 mm",
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "A-31",
     "doc": "A",
     "title": "03-2 · 水泵声音检测接口",
     "section": "音频异常分数阈值",
-    "location": "L8-L11",
-    "text": " aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066",
+    "location": "L9-L12",
+    "text": "aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066 raw_status = abnormal 当且仅当 p ≥ t，否则为 normal。",
     "part": "音频异常分数阈值",
     "product_model": null,
     "defect": "音频异常分数阈值",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "A-32",
@@ -445,7 +445,7 @@
     "defect": "音频置信度分箱",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "A-33",
@@ -459,7 +459,7 @@
     "defect": "音频拒识与复核",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "F-34",
@@ -473,7 +473,7 @@
     "defect": "身份与时间同步",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "F-35",
@@ -487,7 +487,7 @@
     "defect": "模态分数与尺寸",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "F-36",
@@ -501,7 +501,7 @@
     "defect": "融合判定与冲突",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "C-37",
@@ -515,7 +515,7 @@
     "defect": "模拟配对边界",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "C-38",
@@ -529,7 +529,7 @@
     "defect": "固定模拟尺寸",
     "standard": "项目验证口径，仅供教学",
     "tolerance": "20±0.1 mm",
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   },
   {
     "id": "C-39",
@@ -543,6 +543,6 @@
     "defect": "误判案例",
     "standard": "项目验证口径，仅供教学",
     "tolerance": null,
-    "version": "kb-1.0"
+    "version": "kb-1.1"
   }
 ]

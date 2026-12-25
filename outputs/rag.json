@@ -110,7 +110,7 @@
         "A-32",
         "F-35"
       ],
-      "answer": " aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066",
+      "answer": "aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066 raw_status = abnormal 当且仅当 p ≥ t，否则为 normal。",
       "recall": 1.0,
       "supported": 1,
       "relevant": 1
@@ -122,7 +122,7 @@
       "hits": [
         "A-32",
         "F-35",
-        "C-38"
+        "A-31"
       ],
       "answer": "k = min(4, floor(5p))，分箱键为原始二分类编号与 k 的组合，正常 0，异常 1。以 D04 设备 04 验证集同判定且同箱的 N 条录音为参照，C 为判对数。 confidence = (C + 1) / (N + 2) confidence_support = N  复核、多段汇总或 N < 20 时，confidence 为 null，不是零。每段可单独查看。异常分数用于排序，置信度描述验证集同类判断的历史可靠性，不是单条正确概率，也不等于分数或阈值距离。验证集同时参与选模与选阈值，未做外部概率校准。例如 D04_03101 原音分数约 0.9991，落入 1_4 箱，N=38，C=25，置信度为 26/40 = 0.65。",
       "recall": 1.0,
@@ -284,5 +284,5 @@
     }
   ],
   "engine": "Ragas NonLLMContextRecall@3 + extractive checks",
-  "version": "kb-1.0"
+  "version": "kb-1.1"
 }
