@@ -145,7 +145,7 @@ async function load(uid, rid) {
         'image"><figcaption>原始图像</figcaption></figure><figure><img alt="热图离线" src="' +
         base +
         'heat"><figcaption>分类响应热图</figcaption></figure></div><div class="sub"><b>Qwen3-VL　</b>' +
-        esc(o.appearance || "无法确认") +
+        (o.cached ? "已缓存 · " : "") + esc(o.appearance || "无法确认") +
         "　·　位置 " +
         esc(o.location || "无法确认") +
         "　" +

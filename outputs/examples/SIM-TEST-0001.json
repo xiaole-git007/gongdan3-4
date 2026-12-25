@@ -8,8 +8,8 @@
     "pairing_type": "synthetic"
   },
   "inspection_time": "2026-01-01T00:00:00Z",
-  "generated_at": "2026-12-25T07:03:28.260249+00:00",
-  "run_id": "7f9b8d109b9d400c9c528a429b030258",
+  "generated_at": "2026-12-25T07:08:45.407829+00:00",
+  "run_id": "6e9970f5e6724459a363f32a8ecedda8",
   "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。音频上游拒识。",
   "visual_findings": [
     {
@@ -199,7 +199,7 @@
       "location": "/2/items/4/4",
       "text": "V04 叶轮不良 ｜ 铸造或加工异常 ｜ 样板比对 → ResNet 二分类 ｜ 仅 ok_front / def_front，留概率与图，不能推定裂纹位置",
       "doc": "B",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "V-27",
@@ -208,7 +208,7 @@
       "location": "L40-L40",
       "text": "首轮对比后增加验证集校准步骤，脚本仅使用 1277 张验证图，最大化偏重召回的 F2，阈值 0.1540263，验证 F2 约 0.996。同批复测从 [[80,0],[1,79]] 到 [[80,0],[0,80]]。此为已观察测试集的复测，仍需全新盲测。界面显示被判类别的概率，阈值作用于 NG 概率。全局均值池化接线性层时，类别 logit 对通道的梯度等于通道权重除以空间面积，据此直接计算 Grad-CAM。该图仅解释分类关注区域。",
       "doc": "V",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "C-37",
@@ -217,7 +217,7 @@
       "location": "L4-L4",
       "text": "本轮验证接口、规则、冲突处理和模拟配对训练流程。可核实的同产品同步事件为 0，真实效果、真实 M01 及产线放行能力均未验证。D03 是铸件，D04 是水泵，不能据此说明两者共同描述某台设备。上游模型冻结，本轮重新训练投影和三个分类头。",
       "doc": "C",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "C-38",
@@ -226,7 +226,7 @@
       "location": "L7-L7",
       "text": "controlled-v1 在工单 03-1 既有 train / val / test 内分别取图。工单 03-2 的 id_00、id_02 训练，id_04 验证，id_06 留出。仅用原始 D04，未加噪。分组内按版本与编号摘要稳定排序，音频正常、异常各自交替匹配视觉两类，用完某类后才取另一类。每个原样本仅用一次，按 RGB 和 PCM 哈希查重。未入选 3,925 个编号保存在 datasets/quarantine.json。模拟时间、产品、批次和固定合格尺寸 20±0.1 mm 均为构造条件。联合标签取两项原标注的逻辑或，尺寸不参与训练。真实清单单独存放。",
       "doc": "C",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "B-13",
@@ -235,16 +235,16 @@
       "location": "/3/items/5/4",
       "text": "A04 水泵异常／失衡嫌疑 ｜ 稳态比听、检查转速 ｜ 同工况评分，高分锁件，复测及拆检后定因 ｜ 转速、负载、音段与工单",
       "doc": "B",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "A-31",
       "title": "03-2 · 水泵声音检测接口",
       "section": "音频异常分数阈值",
-      "location": "L8-L11",
-      "text": "aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066",
+      "location": "L9-L12",
+      "text": "aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066 raw_status = abnormal 当且仅当 p ≥ t，否则为 normal。",
       "doc": "A",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "B-23",
@@ -253,7 +253,7 @@
       "location": "/3/items/6",
       "text": "!削波、静音、采集丢帧或工况未知均标为无效输入，重新采集。公开水泵异常标签不能直接用作故障根因。",
       "doc": "B",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     },
     {
       "id": "F-36",
@@ -262,7 +262,7 @@
       "location": "L16-L16",
       "text": "R1 关键尺寸超差拦截。R2/R3 视觉可信 NG 拦截。R4 模态缺失、置信为空或低于 0.60、上游拒识或单独音频异常时暂停。R5 三项满足才 OK。冲突和低置信独立置 manual_review，即使质量状态 NG 也需人工处理。加权分 (wᵥqᵥ+wₐqₐ)/(wᵥ+wₐ)，w 为配置先验乘置信，空置信取零，缺一路或分母为零不输出加权。仅为实验参考。",
       "doc": "F",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     }
   ],
   "confidence_score": 0.0,
@@ -276,7 +276,7 @@
   "versions": {
     "report": "1.0",
     "workflow": "graph-1.0",
-    "knowledge": "kb-1.0",
+    "knowledge": "kb-1.1",
     "vlm": "qwen3-vl:2b",
     "visual": "vision_v0.5",
     "audio": "audio_v3.0",

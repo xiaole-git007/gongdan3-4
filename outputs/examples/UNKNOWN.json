@@ -8,8 +8,8 @@
     "pairing_type": "incomplete"
   },
   "inspection_time": null,
-  "generated_at": "2026-12-25T07:03:28.488167+00:00",
-  "run_id": "5626bfe9e5e0499b9d9204b8e9024d43",
+  "generated_at": "2026-12-25T07:08:45.656180+00:00",
+  "run_id": "6fca8ff76fc246ff9e7bfd85b0955af8",
   "inspection_summary": "知识不足。证据不足，无法给出整机结论。",
   "visual_findings": [],
   "measurement_findings": [],
@@ -29,7 +29,7 @@
   "versions": {
     "report": "1.0",
     "workflow": "graph-1.0",
-    "knowledge": "kb-1.0",
+    "knowledge": "kb-1.1",
     "vlm": null,
     "visual": null,
     "audio": null,

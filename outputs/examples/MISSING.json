@@ -8,8 +8,8 @@
     "pairing_type": "incomplete"
   },
   "inspection_time": null,
-  "generated_at": "2026-12-25T07:03:28.471052+00:00",
-  "run_id": "addab10c3835405cb137b583e8b945de",
+  "generated_at": "2026-12-25T07:08:45.633224+00:00",
+  "run_id": "dbe36d6850304593abeec51d33c30e24",
   "inspection_summary": "证据不足，无法给出整机结论。",
   "visual_findings": [],
   "measurement_findings": [],
@@ -25,7 +25,7 @@
       "location": "/9/items/5",
       "text": "先拒绝身份冲突或重复站。有效且已确认的 NG 优先隔离；缺站、输入无效、低置信或未裁决冲突转 REVIEW；全部必检项有效且合格才 OK。无效证据不得生成有效 NG。教学数据禁发物理放行命令。",
       "doc": "B",
-      "version": "kb-1.0"
+      "version": "kb-1.1"
     }
   ],
   "confidence_score": 0.0,
@@ -38,7 +38,7 @@
   "versions": {
     "report": "1.0",
     "workflow": "graph-1.0",
-    "knowledge": "kb-1.0",
+    "knowledge": "kb-1.1",
     "vlm": null,
     "visual": null,
     "audio": null,

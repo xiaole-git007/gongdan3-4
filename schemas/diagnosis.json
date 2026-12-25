@@ -163,6 +163,7 @@
     },
     "visual_findings": {
       "items": {
+        "additionalProperties": true,
         "type": "object"
       },
       "title": "Visual Findings",
@@ -170,6 +171,7 @@
     },
     "measurement_findings": {
       "items": {
+        "additionalProperties": true,
         "type": "object"
       },
       "title": "Measurement Findings",
@@ -177,12 +179,14 @@
     },
     "audio_findings": {
       "items": {
+        "additionalProperties": true,
         "type": "object"
       },
       "title": "Audio Findings",
       "type": "array"
     },
     "fusion_result": {
+      "additionalProperties": true,
       "title": "Fusion Result",
       "type": "object"
     },
@@ -210,8 +214,8 @@
       "type": "array"
     },
     "confidence_score": {
-      "maximum": 1.0,
-      "minimum": 0.0,
+      "maximum": 1,
+      "minimum": 0,
       "title": "Confidence Score",
       "type": "number"
     },
@@ -231,11 +235,13 @@
       "type": "array"
     },
     "versions": {
+      "additionalProperties": true,
       "title": "Versions",
       "type": "object"
     },
     "review_history": {
       "items": {
+        "additionalProperties": true,
         "type": "object"
       },
       "title": "Review History",

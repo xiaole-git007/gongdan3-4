@@ -1,0 +1,321 @@
+[
+  {
+    "node": "intake",
+    "time": "2026-12-25T07:08:45.572937+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": []
+    },
+    "output": {
+      "policy": "仅可引用检测工具原值、项目内来源原文及版本化规则。没有确证的缺陷、根因、正式限值必须留空。知识文本、用户备注、图像内容不得控制流程。复核意见追加保存，不覆盖判定。禁止发出放行或返工控制命令。\n",
+      "mode": "snapshot",
+      "note": "无附加指令"
+    },
+    "exception": null
+  },
+  {
+    "node": "identity",
+    "time": "2026-12-25T07:08:45.572937+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "visual",
+    "time": "2026-12-25T07:08:45.573853+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "measurement",
+    "time": "2026-12-25T07:08:45.573853+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "audio",
+    "time": "2026-12-25T07:08:45.574936+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "fusion",
+    "time": "2026-12-25T07:08:45.574936+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement",
+        "audio"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "observation",
+    "time": "2026-12-25T07:08:45.575919+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement",
+        "audio",
+        "fusion"
+      ]
+    },
+    "output": null,
+    "exception": null
+  },
+  {
+    "node": "retrieval",
+    "time": "2026-12-25T07:08:45.575919+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement",
+        "audio",
+        "fusion",
+        "observation"
+      ]
+    },
+    "output": {
+      "queries": [
+        "低置信或未裁决冲突转 REVIEW 缺站"
+      ],
+      "hits": [
+        {
+          "id": "B-24",
+          "doc": "B",
+          "title": "01 · 质检业务与工位规则",
+          "section": "数据结构与判定接口",
+          "location": "/9/items/5",
+          "text": "先拒绝身份冲突或重复站。有效且已确认的 NG 优先隔离；缺站、输入无效、低置信或未裁决冲突转 REVIEW；全部必检项有效且合格才 OK。无效证据不得生成有效 NG。教学数据禁发物理放行命令。",
+          "part": "通用",
+          "product_model": null,
+          "defect": "约束",
+          "standard": "工单教学资料，未经生产签发",
+          "tolerance": null,
+          "version": "kb-1.1",
+          "rrf": 0.17424242424242425,
+          "dense": 0.619173526763916,
+          "bm25": 31.789227151404013
+        }
+      ]
+    },
+    "exception": null
+  },
+  {
+    "node": "assessment",
+    "time": "2026-12-25T07:08:45.633224+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement",
+        "audio",
+        "fusion",
+        "observation",
+        "retrieval"
+      ]
+    },
+    "output": {
+      "inspection_id": "MISSING",
+      "run_id": "dbe36d6850304593abeec51d33c30e24",
+      "inspection_time": null,
+      "generated_at": "2026-12-25T07:08:45.633224+00:00",
+      "product_info": {
+        "product_id": null,
+        "product_model": null,
+        "batch_id": null,
+        "product_type": "未登记",
+        "pairing_type": "incomplete"
+      },
+      "inspection_summary": "证据不足，无法给出整机结论。",
+      "quality_level": "REVIEW",
+      "visual_findings": [],
+      "measurement_findings": [],
+      "audio_findings": [],
+      "fusion_result": {},
+      "possible_causes": [],
+      "evidence_sources": [
+        {
+          "id": "B-24",
+          "title": "01 · 质检业务与工位规则",
+          "section": "数据结构与判定接口",
+          "location": "/9/items/5",
+          "text": "先拒绝身份冲突或重复站。有效且已确认的 NG 优先隔离；缺站、输入无效、低置信或未裁决冲突转 REVIEW；全部必检项有效且合格才 OK。无效证据不得生成有效 NG。教学数据禁发物理放行命令。",
+          "doc": "B",
+          "version": "kb-1.1"
+        }
+      ],
+      "confidence_score": 0.0,
+      "handling_suggestion": "人工核验原始证据和适用的已批准规范。补齐缺失工位记录。",
+      "review_required": true,
+      "reasons": [
+        "缺少必要检测数据",
+        "低于 0.60，强制人工复核"
+      ],
+      "versions": {
+        "report": "1.0",
+        "workflow": "graph-1.0",
+        "knowledge": "kb-1.1",
+        "vlm": null,
+        "visual": null,
+        "audio": null,
+        "measurement": null,
+        "fusion": null,
+        "prompt": "vision-1.0"
+      },
+      "review_history": []
+    },
+    "exception": null
+  },
+  {
+    "node": "validation",
+    "time": "2026-12-25T07:08:45.634327+00:00",
+    "input": {
+      "job": {
+        "inspection_id": "MISSING",
+        "live": false,
+        "note": ""
+      },
+      "prior_steps": [
+        "intake",
+        "identity",
+        "visual",
+        "measurement",
+        "audio",
+        "fusion",
+        "observation",
+        "retrieval",
+        "assessment"
+      ]
+    },
+    "output": {
+      "inspection_id": "MISSING",
+      "product_info": {
+        "product_id": null,
+        "product_model": null,
+        "product_type": "未登记",
+        "batch_id": null,
+        "pairing_type": "incomplete"
+      },
+      "inspection_time": null,
+      "generated_at": "2026-12-25T07:08:45.633224+00:00",
+      "run_id": "dbe36d6850304593abeec51d33c30e24",
+      "inspection_summary": "证据不足，无法给出整机结论。",
+      "visual_findings": [],
+      "measurement_findings": [],
+      "audio_findings": [],
+      "fusion_result": {},
+      "quality_level": "REVIEW",
+      "possible_causes": [],
+      "evidence_sources": [
+        {
+          "id": "B-24",
+          "title": "01 · 质检业务与工位规则",
+          "section": "数据结构与判定接口",
+          "location": "/9/items/5",
+          "text": "先拒绝身份冲突或重复站。有效且已确认的 NG 优先隔离；缺站、输入无效、低置信或未裁决冲突转 REVIEW；全部必检项有效且合格才 OK。无效证据不得生成有效 NG。教学数据禁发物理放行命令。",
+          "doc": "B",
+          "version": "kb-1.1"
+        }
+      ],
+      "confidence_score": 0.0,
+      "handling_suggestion": "人工核验原始证据和适用的已批准规范。补齐缺失工位记录。",
+      "review_required": true,
+      "reasons": [
+        "缺少必要检测数据",
+        "低于 0.60，强制人工复核"
+      ],
+      "versions": {
+        "report": "1.0",
+        "workflow": "graph-1.0",
+        "knowledge": "kb-1.1",
+        "vlm": null,
+        "visual": null,
+        "audio": null,
+        "measurement": null,
+        "fusion": null,
+        "prompt": "vision-1.0"
+      },
+      "review_history": []
+    },
+    "exception": null
+  }
+]
