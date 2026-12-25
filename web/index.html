@@ -1,11 +1,104 @@
-<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>质检实验室 · 智能诊断</title><link rel="stylesheet" href="style.css">
-<header><strong><svg viewBox="0 0 32 32" width="32" height="32" stroke="#5ee3c6" stroke-width="2.6" fill="none"><path d="M16 2 29 9V23L16 30 3 23V9Z"/><path d="M5 16h6l3-7 4 14 3-7h6"/></svg>质检实验室</strong>
-<nav><button class="on">诊断工作台</button><button>知识检索</button><button>评测与验收</button></nav><a href="/docs" target="_blank">API 文档 ↗</a><span>工单 03-4</span></header>
-<main><section id="home">
-<div class="bar top"><h1>智能质量诊断</h1><small>教学验证　/　仅供辅助复核</small><div class="bar actions"><a id="json">JSON ↓</a><a class="primary" id="html">导出报告 ↓</a></div></div>
-<div class="layout"><aside><div class="bar"><h3>检测任务</h3><small id="total"></small></div><div id="list"></div>
-<form id="lookup"><label>按 03-3 编号诊断</label><input id="uid" placeholder="SIM-TEST-0002" required pattern="SIM-TEST-[0-9]{4}"><button class="light">实时调用上游服务</button></form></aside>
-<article id="detail">正在加载检测记录…</article><div id="side"></div></div></section>
-<section hidden id="kb"><h1>质量知识检索</h1><p>工单项目资料 · 39 个段落与表格行 · 未收录生产签发标准</p><form id="find" class="bar"><input id="question" value="叶轮不良能否推定裂纹位置" required maxlength="160"><button class="primary">检索原文</button></form><div id="hits"></div></section>
-<section hidden id="metrics"></section></main>
-<dialog id="modal"><form id="form"><div class="bar"><h2>人工复核</h2><button type="button" id="close">关闭 ×</button></div><p id="ref"></p><label>复核人<input required maxlength="60" name="reviewer"></label><label>处理意见<select name="conclusion" required><option value="">请选择</option><option>复测</option><option>维持拦截</option><option>申请进一步核验</option><option>模拟判定一致</option></select></label><label>复核依据<textarea rows="4" name="opinion" required minlength="3" maxlength="1200"></textarea></label><small>保存时记录时间与修订号，原始检测结果保持不变。</small><p id="notice"></p><button class="primary">保存复核</button></form></dialog><div hidden id="toast"></div><script src="app.js"></script></html>
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>质检实验室 · 智能诊断</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <strong
+      ><svg
+        viewBox="0 0 32 32"
+        width="32"
+        height="32"
+        stroke="#5ee3c6"
+        stroke-width="2.6"
+        fill="none"
+      >
+        <path d="M16 2 29 9V23L16 30 3 23V9Z" />
+        <path d="M5 16h6l3-7 4 14 3-7h6" /></svg
+      >质检实验室</strong
+    >
+    <nav>
+      <button class="on">诊断工作台</button><button>知识检索</button
+      ><button>评测与验收</button>
+    </nav>
+    <a href="/docs" target="_blank">API 文档 ↗</a><span>工单 03-4</span>
+  </header>
+  <main>
+    <section id="home">
+      <div class="bar top">
+        <h1>智能质量诊断</h1>
+        <small>教学验证　/　仅供辅助复核</small>
+        <div class="bar actions">
+          <a id="json">JSON ↓</a><a class="primary" id="html">导出报告 ↓</a>
+        </div>
+      </div>
+      <div class="layout">
+        <aside>
+          <div class="bar">
+            <h3>检测任务</h3>
+            <small id="total"></small>
+          </div>
+          <div id="list"></div>
+          <form id="lookup">
+            <label>按 03-3 编号诊断</label
+            ><input
+              id="uid"
+              placeholder="SIM-TEST-0002"
+              required
+              pattern="SIM-TEST-[0-9]{4}"
+            /><button class="light">实时调用上游服务</button>
+          </form>
+        </aside>
+        <article id="detail">正在加载检测记录…</article>
+        <div id="side"></div>
+      </div>
+    </section>
+    <section hidden id="kb">
+      <h1>质量知识检索</h1>
+      <p>工单项目资料 · 39 个段落与表格行 · 未收录生产签发标准</p>
+      <form id="find" class="bar">
+        <input
+          id="question"
+          value="叶轮不良能否推定裂纹位置"
+          required
+          maxlength="160"
+        /><button class="primary">检索原文</button>
+      </form>
+      <div id="hits"></div>
+    </section>
+    <section hidden id="metrics"></section>
+  </main>
+  <dialog id="modal">
+    <form id="form">
+      <div class="bar">
+        <h2>人工复核</h2>
+        <button type="button" id="close">关闭 ×</button>
+      </div>
+      <p id="ref"></p>
+      <label>复核人<input required maxlength="60" name="reviewer" /></label
+      ><label
+        >处理意见<select name="conclusion" required>
+          <option value="">请选择</option>
+          <option>复测</option>
+          <option>维持拦截</option>
+          <option>申请进一步核验</option>
+          <option>模拟判定一致</option>
+        </select></label
+      ><label
+        >复核依据<textarea
+          rows="4"
+          name="opinion"
+          required
+          minlength="3"
+          maxlength="1200"
+        ></textarea></label
+      ><small>保存时记录时间与修订号，原始检测结果保持不变。</small>
+      <p id="notice"></p>
+      <button class="primary">保存复核</button>
+    </form>
+  </dialog>
+  <div hidden id="toast"></div>
+  <script src="app.js"></script>
+</html>
