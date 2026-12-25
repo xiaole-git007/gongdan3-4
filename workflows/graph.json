@@ -1,0 +1,26 @@
+{
+  "version": "graph-1.0",
+  "nodes": [
+    "intake",
+    "identity",
+    "visual",
+    "measurement",
+    "audio",
+    "fusion",
+    "observation",
+    "retrieval",
+    "assessment",
+    "validation"
+  ],
+  "inputs": [
+    "03-1",
+    "03-2",
+    "03-3"
+  ],
+  "outputs": [
+    "JSON",
+    "HTML"
+  ],
+  "policy": "diagnosis-1.0",
+  "score_drift_limit": 0.001
+}
