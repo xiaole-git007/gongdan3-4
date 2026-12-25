@@ -12,7 +12,31 @@ with sync_playwright() as pw:
     p.wait_for_function(
         "document.querySelector('audio').duration>0 && Array.from(document.images).every(x=>x.naturalWidth)"
     )
+    p.wait_for_selector("#wave[data-ready=true]")
     p.screenshot(path="docs/工作台.jpg")
+    p.screenshot(path="docs/全页.jpg", full_page=True, quality=93)
+    p.locator("#wave").click()
+    p.wait_for_function("Math.abs(document.querySelector('audio').currentTime-5)<0.15")
+    p.locator("#wave").press("ArrowRight")
+    p.wait_for_function("Math.abs(document.querySelector('audio').currentTime-6)<0.15")
+    p.locator(".images figure").first.click()
+    assert p.locator("#large img").count() == 2
+    p.locator("#dismiss").click()
+    p.locator("#next").click()
+    p.wait_for_selector('.hero h2:text("0125")')
+    p.locator("[data-filter=ng]").click()
+    p.wait_for_selector(".hero .NG")
+    p.locator("[data-filter=conflict]").click()
+    p.wait_for_selector('.hero h2:text("0002")')
+    assert p.locator(".case").count() >= 2
+    p.locator("#search").fill("0125")
+    assert p.locator(".case").count() == 1
+    p.locator("#search").fill("")
+    p.locator("[data-filter=all]").click()
+    with p.expect_download() as csv:
+        p.locator(".ledger").click()
+    assert "运行编号" in Path(csv.value.path()).read_text("utf8")
+    print("PASS waveform seek, image comparison, filters, CSV")
     with p.expect_download() as dl:
         p.locator("#html").click()
     assert "质量诊断报告" in Path(dl.value.path()).read_text("utf8")

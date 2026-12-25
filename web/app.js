@@ -64,34 +64,14 @@ function ref(x) {
 }
 async function load(uid, rid) {
   let no = ++seq,
-    c = await api("cases"),
-    labels = Object.fromEntries(
-      Object.entries(c.cases).map(([n, k]) => [k, n]),
-    ),
-    ids = [
-      ...new Set([...Object.values(c.cases), ...c.runs.map((r) => r.uid)]),
-    ];
+    c = await api("cases");
   let versions = c.runs.filter((r) => r.uid === uid),
     data = await api("report/" + (rid || versions[0].run));
   if (no !== seq) return;
   cat = c;
   d = data;
   toast("");
-  $("total").textContent = ids.length + " 项";
-  $("list").innerHTML = ids
-    .map(
-      (k) =>
-        '<button class="case ' +
-        (uid === k ? "on" : "") +
-        '" data-uid="' +
-        esc(k) +
-        '"><b>' +
-        esc(labels[k] || "自选事件") +
-        "</b><small>" +
-        esc(k) +
-        "</small></button>",
-    )
-    .join("");
+  queue();
   let r = d.run_id,
     base = "/api/media/" + r + "/",
     v = d.visual_findings[0],
@@ -112,8 +92,12 @@ async function load(uid, rid) {
     '<div class="card hero"><div class="bar"><h2>' +
     esc(uid) +
     "</h2>" +
+    '<span class="route">融合 ' +
+    esc(f.quality_status || "缺失") +
+    " → 诊断</span>" +
     tag(d.quality_level) +
     '<button id="fill">填写复核</button></div><small>' +
+    (r !== versions[0].run ? "历史版本 · " : "") +
     kind +
     "　·　" +
     esc(d.product_info.product_type) +
@@ -127,7 +111,7 @@ async function load(uid, rid) {
     (d.review_required ? "必需" : "可选") +
     "　·　" +
     d.review_history.length +
-    " 条记录</small></div></div>";
+    " 条记录</small></div><details><summary>指标计算与复核条件</summary>复算一致且尺寸、规则齐备时，取融合输入中视觉 '+pct(f.raw?.visual?.confidence)+' 与音频 '+pct(f.raw?.audio?.confidence)+' 的较小值。缺值或条件不足记零，低于 0.60 强制复核。该指标不代表合格概率，自动建议已关闭。</details></div>";
   let vis =
     '<div class="card"><div class="bar"><h3>视觉证据</h3>' +
     (v
@@ -145,7 +129,8 @@ async function load(uid, rid) {
         'image"><figcaption>原始图像</figcaption></figure><figure><img alt="热图离线" src="' +
         base +
         'heat"><figcaption>分类响应热图</figcaption></figure></div><div class="sub"><b>Qwen3-VL　</b>' +
-        (o.cached ? "已缓存 · " : "") + esc(o.appearance || "无法确认") +
+        (o.cached ? "已缓存 · " : "") +
+        esc(o.appearance || "无法确认") +
         "　·　位置 " +
         esc(o.location || "无法确认") +
         "　" +
@@ -173,14 +158,18 @@ async function load(uid, rid) {
         m.tolerance_min_mm +
         " – " +
         m.tolerance_max_mm +
-        " mm</small><small>" +
+        " mm</small><div class=margin>" +
+        margin(m) +
+        "</div><small>" +
         (m.model_version === "fixture-v1"
           ? "模拟标称值 · 非实测"
           : esc(m.source)) +
         "</small>"
       : "待补充") +
     '</div><div class="card"><div class="bar"><h3>音频检测</h3>' +
-    (a ? tag(ac.raw_status.toUpperCase()) : "") +
+    (a
+      ? tag(ac.manual_review ? "上游拒识" : ac.raw_status.toUpperCase())
+      : "") +
     "</div>" +
     (a
       ? "<small>异常分 " +
@@ -190,8 +179,10 @@ async function load(uid, rid) {
         "</small><small>" +
         esc(a.sample_id) +
         " · " +
-        (ac.manual_review ? "上游拒识" : "置信度 " + pct(ac.confidence)) +
-        '</small><audio controls preload="metadata" src="' +
+        (ac.manual_review
+          ? "原判 " + esc(ac.raw_status)
+          : "置信度 " + pct(ac.confidence)) +
+        '</small><canvas id="wave" role="slider" aria-label="复听位置（秒）" tabindex="0" title="点击波形定位复听" width="672" height="88"></canvas><audio controls preload="metadata" data-src="' +
         base +
         'wav"></audio>'
       : "待补充") +
@@ -225,7 +216,7 @@ async function load(uid, rid) {
     '</select></div><details id="log"><summary>查看工具调用及异常</summary><div id="logdata"></div></details><button class="light" id="rerun">重新诊断当前任务</button></div>';
   $("side").innerHTML =
     '<div class="card"><h3>复核与处置</h3><div class="warn">' +
-    d.reasons.map(esc).join("<br>") +
+    d.reasons.map((t) => "<div>" + esc(t) + "</div>").join("") +
     "</div><b>排查方向</b><p>" +
     esc(
       d.possible_causes
@@ -254,8 +245,11 @@ async function load(uid, rid) {
     '</details></div><div class="card"><div class="bar"><h3>知识依据</h3><small>' +
     d.evidence_sources.length +
     " 条引用</small></div><small>项目资料 · 未提供生产签发标准</small>" +
+    '<div class="sources">' +
     d.evidence_sources.map(ref).join("") +
+    "</div>" +
     "</div>";
+  evidence();
   $("fill").onclick = () => {
     $("form").reset();
     $("ref").textContent = uid + " · " + r.slice(0, 8);
@@ -298,7 +292,7 @@ async function run(uid, live) {
 }
 $("list").onclick = (e) => {
   let b = e.target.closest("button");
-  if (b && !busy) load(b.dataset.uid);
+  if (b && !busy) load(b.dataset.uid).catch((e) => toast(e.message));
 };
 $("lookup").onsubmit = (e) => {
   e.preventDefault();
@@ -407,4 +401,6 @@ document.querySelectorAll("nav button").forEach(
       if (i === 2) metrics();
     }),
 );
-load("SIM-TEST-0002").catch((err) => toast(err.message));
+window.addEventListener("DOMContentLoaded", () =>
+  load("SIM-TEST-0002").catch((err) => toast(err.message)),
+);

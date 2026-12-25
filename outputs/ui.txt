@@ -1,1 +1,2 @@
+PASS waveform seek, image comparison, filters, CSV
 PASS desktop, audio, image, download, review form, citation, missing, RAG, evaluation, mobile

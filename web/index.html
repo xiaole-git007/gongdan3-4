@@ -31,16 +31,26 @@
         <h1>智能质量诊断</h1>
         <small>教学验证　/　仅供辅助复核</small>
         <div class="bar actions">
-          <a id="json">JSON ↓</a><a class="primary" id="html">导出报告 ↓</a>
+          <a class="ledger" href="/api/ledger.csv">全版本台账 ↓</a
+          ><a id="json">JSON ↓</a><a class="primary" id="html">导出报告 ↓</a>
         </div>
       </div>
+      <div id="filters" aria-label="按各任务最新运行筛选"></div>
+      <div id="outside" class="warn" hidden role="status"></div>
       <div class="layout">
         <aside>
           <div class="bar">
             <h3>检测任务</h3>
             <small id="total"></small>
           </div>
+          <input
+            id="search"
+            type="search"
+            aria-label="任务搜索"
+            placeholder="搜索名称或编号"
+          />
           <div id="list"></div>
+          <button id="next" class="light">下一条未填写 →</button>
           <form id="lookup">
             <label>按 03-3 编号诊断</label
             ><input
@@ -99,6 +109,22 @@
       <button class="primary">保存复核</button>
     </form>
   </dialog>
-  <div hidden id="toast"></div>
+  <dialog id="compare">
+    <div class="bar">
+      <h2>视觉证据对照</h2>
+      <input
+        id="zoom"
+        type="range"
+        min="100"
+        max="250"
+        value="100"
+        aria-label="放大比例"
+      /><button id="dismiss">关闭 ×</button>
+    </div>
+    <div class="viewport"><div class="images" id="large"></div></div>
+    <small>热图显示分类响应，具体位置需核对原件。</small>
+  </dialog>
+  <div hidden role="status" id="toast"></div>
   <script src="app.js"></script>
+  <script src="evidence.js"></script>
 </html>
