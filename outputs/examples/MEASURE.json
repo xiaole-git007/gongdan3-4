@@ -1,0 +1,68 @@
+{
+  "inspection_id": "MEASURE",
+  "product_info": {
+    "product_id": null,
+    "product_model": null,
+    "product_type": "公开卡片长边",
+    "batch_id": null,
+    "pairing_type": "standalone"
+  },
+  "inspection_time": null,
+  "generated_at": "2026-12-25T07:02:58.840700+00:00",
+  "run_id": "e4b2052f418c444bbda9d87cc75b2f20",
+  "inspection_summary": "尺寸超差。证据不足，无法给出整机结论。",
+  "visual_findings": [],
+  "measurement_findings": [
+    {
+      "item": "length",
+      "measured_mm": 83.67724609375,
+      "reference_mm": 85.6,
+      "tolerance_min_mm": 85.5,
+      "tolerance_max_mm": 85.7,
+      "absolute_error_mm": 1.9227539062499943,
+      "relative_error_pct": 2.246207834404199,
+      "over_limit_mm": 1.82275390625,
+      "status": "NG",
+      "model_version": "geometry_v1",
+      "result_id": "object_01_a.jpg",
+      "source": "公开实拍参考值，未提供计量证书",
+      "calibration_id": "public_9e3adc7"
+    }
+  ],
+  "audio_findings": [],
+  "fusion_result": {},
+  "quality_level": "NG",
+  "possible_causes": [],
+  "evidence_sources": [
+    {
+      "id": "M-30",
+      "title": "03-1 · 公开实拍验证",
+      "section": "实拍尺寸教学公差与测量限制",
+      "location": "L14-L16",
+      "text": "6 张有效照片对参考值的 MAE 为 1.0464 mm。演示按参考值 ±0.10 mm 设置上下限，2 张在范围内，4 张超出，另 2 张拒测。该判定只能说明视觉读数与参考值的偏离，不代表物体质量。书本纹理与反射造成分割困难，手机厚度及不同姿态可能引入视差。两张照片位置不同，不能作为固定工位重复性验收。  原仓库提供尺寸表，未核实卡尺读数或校准证书。尚缺可溯源标准件以及在实际工位拍摄的重复测量照片。V08–V11 的实拍补充记录见 public_tests.txt。",
+      "doc": "M",
+      "version": "kb-1.0"
+    }
+  ],
+  "confidence_score": 0.0,
+  "handling_suggestion": "人工核验原始证据和适用的已批准规范。隔离本次超差结果，使用可溯源量具复测。补齐缺失工位记录。",
+  "review_required": true,
+  "reasons": [
+    "缺少必要检测数据",
+    "仅公开实拍测量演示，未提供计量证书",
+    "关键尺寸超出示例公差",
+    "低于 0.60，强制人工复核"
+  ],
+  "versions": {
+    "report": "1.0",
+    "workflow": "graph-1.0",
+    "knowledge": "kb-1.0",
+    "vlm": null,
+    "visual": null,
+    "audio": null,
+    "measurement": "geometry_v1",
+    "fusion": null,
+    "prompt": "vision-1.0"
+  },
+  "review_history": []
+}

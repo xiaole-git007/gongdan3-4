@@ -36,9 +36,12 @@ def search(query,k=3):
     vectors,bm=index()
     words=tokens(query)
     if not words:return []
+    codes=re.findall(r'(?i)[a-z]+[-_]?\d{2,}',query)
+    if any(not any(c.lower() in content(x).lower() for x in docs) for c in codes):return []
+    if any(w in query for w in ('国标','军标','国家标准','正式标准','强制性标准','军用标准','ISO ','GB/')):return []
     lex=bm.get_scores(words)
     dense=vectors@embed([query])[0]
     def ranks(x):return np.argsort(np.argsort(-x,kind='stable'))+1
     score=1/(10+ranks(lex))+1/(10+ranks(dense))
-    return [dict(**docs[i],rrf=float(score[i]),dense=float(dense[i]),bm25=float(lex[i])) for i in np.argsort(-score) if lex[i]>0 and dense[i]>.28][:k]
+    return [dict(**docs[i],rrf=float(score[i]),dense=float(dense[i]),bm25=float(lex[i])) for i in np.argsort(-score) if lex[i]>0 and dense[i]>.28 and all(c.lower() in content(docs[i]).lower() for c in codes)][:k]
 if __name__=='__main__':build()
