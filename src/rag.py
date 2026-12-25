@@ -104,9 +104,16 @@ def search(query, k=3):
         return np.argsort(np.argsort(-x, kind="stable")) + 1
 
     score = 1 / (10 + ranks(lex)) + 1 / (10 + ranks(dense))
+    # Prefer evidence with long exact phrases or explicit physical units.
+    def specificity(row):
+        text=content(row)
+        phrase=any(query[j:j+5] in text for j in range(len(query)-4))
+        numeric=bool(re.search("尺寸|公差|孔径|长度",query) and re.search(r"\d\s*mm",text,re.I))
+        return 0.018*phrase + 0.022*numeric
+    priority=score+np.array([specificity(row) for row in docs])
     return [
         dict(**docs[i], rrf=float(score[i]), dense=float(dense[i]), bm25=float(lex[i]))
-        for i in np.argsort(-score)
+        for i in np.argsort(-priority,kind="stable")
         if lex[i] > 0
         and dense[i] > 0.28
         and all(c.lower() in content(docs[i]).lower() for c in codes)

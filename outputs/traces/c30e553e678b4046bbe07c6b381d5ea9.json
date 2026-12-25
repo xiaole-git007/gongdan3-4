@@ -1,7 +1,7 @@
 [
   {
     "node": "intake",
-    "time": "2026-12-25T07:08:45.471891+00:00",
+    "time": "2026-12-25T08:08:06.153282+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -19,7 +19,7 @@
   },
   {
     "node": "identity",
-    "time": "2026-12-25T07:08:45.472872+00:00",
+    "time": "2026-12-25T08:08:06.155282+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -98,7 +98,7 @@
   },
   {
     "node": "visual",
-    "time": "2026-12-25T07:08:45.473831+00:00",
+    "time": "2026-12-25T08:08:06.165791+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -123,13 +123,13 @@
           "confidence": 0.9990903574260755,
           "threshold": 0.1540262997569806,
           "measurements": [],
-          "visualization": "/results/1a2679f7084c4736b04c57fa514e4921.png",
-          "heatmap": "/results/1a2679f7084c4736b04c57fa514e4921-heat.png",
+          "visualization": "/results/f2426785c29f4072980d79b11a25e33a.png",
+          "heatmap": "/results/f2426785c29f4072980d79b11a25e33a-heat.png",
           "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
           "calibration_id": null,
           "reference_source": null
         },
-        "elapsed_ms": 13.1
+        "elapsed_ms": 12.7
       },
       "image": "54c5ef1223f3c23f5ac379694a850356ee881767b1fec488ea1416c243667b0a",
       "heat": "d42aae7aaeb52fbb088c8b0e5623331e0f0a4d79fb8d1dfa3a209f4fb92f1f48"
@@ -138,7 +138,7 @@
   },
   {
     "node": "measurement",
-    "time": "2026-12-25T07:08:45.474831+00:00",
+    "time": "2026-12-25T08:08:06.183143+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -167,7 +167,7 @@
   },
   {
     "node": "audio",
-    "time": "2026-12-25T07:08:45.475896+00:00",
+    "time": "2026-12-25T08:08:06.185142+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -199,7 +199,7 @@
         "noise_floor": 0.07848487237565051
       },
       "model_version": "audio_v3.0",
-      "service_version": "3.1",
+      "service_version": "3.2",
       "segments": [
         {
           "start": 0,
@@ -226,7 +226,7 @@
   },
   {
     "node": "fusion",
-    "time": "2026-12-25T07:08:45.476879+00:00",
+    "time": "2026-12-25T08:08:06.195632+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -316,7 +316,7 @@
   },
   {
     "node": "observation",
-    "time": "2026-12-25T07:08:45.477934+00:00",
+    "time": "2026-12-25T08:08:06.196632+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -354,7 +354,7 @@
   },
   {
     "node": "retrieval",
-    "time": "2026-12-25T07:08:45.479870+00:00",
+    "time": "2026-12-25T08:08:06.199147+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -525,7 +525,7 @@
   },
   {
     "node": "assessment",
-    "time": "2026-12-25T07:08:45.480899+00:00",
+    "time": "2026-12-25T08:08:06.200154+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -545,9 +545,9 @@
     },
     "output": {
       "inspection_id": "SIM-TEST-0046",
-      "run_id": "a2151f3734ab4f53858ed2d33a48f07e",
+      "run_id": "c30e553e678b4046bbe07c6b381d5ea9",
       "inspection_time": "2026-01-01T00:07:30Z",
-      "generated_at": "2026-12-25T07:08:45.480899+00:00",
+      "generated_at": "2026-12-25T08:08:06.200154+00:00",
       "product_info": {
         "product_id": "P-SIM-TEST-0046",
         "product_model": null,
@@ -571,13 +571,13 @@
               "confidence": 0.9990903574260755,
               "threshold": 0.1540262997569806,
               "measurements": [],
-              "visualization": "/results/1a2679f7084c4736b04c57fa514e4921.png",
-              "heatmap": "/results/1a2679f7084c4736b04c57fa514e4921-heat.png",
+              "visualization": "/results/f2426785c29f4072980d79b11a25e33a.png",
+              "heatmap": "/results/f2426785c29f4072980d79b11a25e33a-heat.png",
               "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
               "calibration_id": null,
               "reference_source": null
             },
-            "elapsed_ms": 13.1
+            "elapsed_ms": 12.7
           },
           "image": "54c5ef1223f3c23f5ac379694a850356ee881767b1fec488ea1416c243667b0a",
           "heat": "d42aae7aaeb52fbb088c8b0e5623331e0f0a4d79fb8d1dfa3a209f4fb92f1f48",
@@ -634,7 +634,7 @@
             "noise_floor": 0.07848487237565051
           },
           "model_version": "audio_v3.0",
-          "service_version": "3.1",
+          "service_version": "3.2",
           "segments": [
             {
               "start": 0,
@@ -835,7 +835,7 @@
   },
   {
     "node": "validation",
-    "time": "2026-12-25T07:08:45.481885+00:00",
+    "time": "2026-12-25T08:08:06.202151+00:00",
     "input": {
       "job": {
         "inspection_id": "SIM-TEST-0046",
@@ -864,8 +864,8 @@
         "pairing_type": "synthetic"
       },
       "inspection_time": "2026-01-01T00:07:30Z",
-      "generated_at": "2026-12-25T07:08:45.480899+00:00",
-      "run_id": "a2151f3734ab4f53858ed2d33a48f07e",
+      "generated_at": "2026-12-25T08:08:06.200154+00:00",
+      "run_id": "c30e553e678b4046bbe07c6b381d5ea9",
       "inspection_summary": "铸件外观分类异常，具体缺陷位置无法确认。模拟尺寸在公差内。原始音频判异常，故障原因无法确认。",
       "visual_findings": [
         {
@@ -881,13 +881,13 @@
               "confidence": 0.9990903574260755,
               "threshold": 0.1540262997569806,
               "measurements": [],
-              "visualization": "/results/1a2679f7084c4736b04c57fa514e4921.png",
-              "heatmap": "/results/1a2679f7084c4736b04c57fa514e4921-heat.png",
+              "visualization": "/results/f2426785c29f4072980d79b11a25e33a.png",
+              "heatmap": "/results/f2426785c29f4072980d79b11a25e33a-heat.png",
               "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
               "calibration_id": null,
               "reference_source": null
             },
-            "elapsed_ms": 13.1
+            "elapsed_ms": 12.7
           },
           "image": "54c5ef1223f3c23f5ac379694a850356ee881767b1fec488ea1416c243667b0a",
           "heat": "d42aae7aaeb52fbb088c8b0e5623331e0f0a4d79fb8d1dfa3a209f4fb92f1f48",
@@ -944,7 +944,7 @@
             "noise_floor": 0.07848487237565051
           },
           "model_version": "audio_v3.0",
-          "service_version": "3.1",
+          "service_version": "3.2",
           "segments": [
             {
               "start": 0,

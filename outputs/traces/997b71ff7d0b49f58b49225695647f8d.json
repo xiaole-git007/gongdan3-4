@@ -1,7 +1,7 @@
 [
   {
     "node": "intake",
-    "time": "2026-12-25T07:08:45.508937+00:00",
+    "time": "2026-12-25T08:08:06.235203+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -19,7 +19,7 @@
   },
   {
     "node": "identity",
-    "time": "2026-12-25T07:08:45.509940+00:00",
+    "time": "2026-12-25T08:08:06.236203+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -35,7 +35,7 @@
   },
   {
     "node": "visual",
-    "time": "2026-12-25T07:08:45.510831+00:00",
+    "time": "2026-12-25T08:08:06.237204+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -52,7 +52,7 @@
   },
   {
     "node": "measurement",
-    "time": "2026-12-25T07:08:45.510831+00:00",
+    "time": "2026-12-25T08:08:06.237204+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -66,6 +66,8 @@
       ]
     },
     "output": {
+      "calibration_proxy_mm": 0.16286401498406844,
+      "manual_review": true,
       "item": "length",
       "measured_mm": 83.67724609375,
       "reference_mm": 85.6,
@@ -84,7 +86,7 @@
   },
   {
     "node": "audio",
-    "time": "2026-12-25T07:08:45.511956+00:00",
+    "time": "2026-12-25T08:08:06.247911+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -103,7 +105,7 @@
   },
   {
     "node": "fusion",
-    "time": "2026-12-25T07:08:45.512939+00:00",
+    "time": "2026-12-25T08:08:06.248916+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -123,7 +125,7 @@
   },
   {
     "node": "observation",
-    "time": "2026-12-25T07:08:45.513833+00:00",
+    "time": "2026-12-25T08:08:06.248916+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -144,7 +146,7 @@
   },
   {
     "node": "retrieval",
-    "time": "2026-12-25T07:08:45.513833+00:00",
+    "time": "2026-12-25T08:08:06.249916+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -189,7 +191,7 @@
   },
   {
     "node": "assessment",
-    "time": "2026-12-25T07:08:45.556203+00:00",
+    "time": "2026-12-25T08:08:06.297199+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -209,9 +211,9 @@
     },
     "output": {
       "inspection_id": "MEASURE",
-      "run_id": "9e2af7deae4b475f95726764941277a5",
+      "run_id": "997b71ff7d0b49f58b49225695647f8d",
       "inspection_time": null,
-      "generated_at": "2026-12-25T07:08:45.556203+00:00",
+      "generated_at": "2026-12-25T08:08:06.297199+00:00",
       "product_info": {
         "product_id": null,
         "product_model": null,
@@ -224,6 +226,8 @@
       "visual_findings": [],
       "measurement_findings": [
         {
+          "calibration_proxy_mm": 0.16286401498406844,
+          "manual_review": true,
           "item": "length",
           "measured_mm": 83.67724609375,
           "reference_mm": 85.6,
@@ -279,7 +283,7 @@
   },
   {
     "node": "validation",
-    "time": "2026-12-25T07:08:45.556762+00:00",
+    "time": "2026-12-25T08:08:06.298725+00:00",
     "input": {
       "job": {
         "inspection_id": "MEASURE",
@@ -308,12 +312,14 @@
         "pairing_type": "standalone"
       },
       "inspection_time": null,
-      "generated_at": "2026-12-25T07:08:45.556203+00:00",
-      "run_id": "9e2af7deae4b475f95726764941277a5",
+      "generated_at": "2026-12-25T08:08:06.297199+00:00",
+      "run_id": "997b71ff7d0b49f58b49225695647f8d",
       "inspection_summary": "尺寸超差。证据不足，无法给出整机结论。",
       "visual_findings": [],
       "measurement_findings": [
         {
+          "calibration_proxy_mm": 0.16286401498406844,
+          "manual_review": true,
           "item": "length",
           "measured_mm": 83.67724609375,
           "reference_mm": 85.6,

@@ -117,3 +117,9 @@ def test_direction(monkeypatch):
     monkeypatch.setattr(vlm, "interpret", lambda v: dict(comparison="无法确认"))
     result = diagnose(Job(inspection_id="SIM-TEST-0105"))
     assert result["quality_level"] == "REVIEW" and result["review_required"]
+
+
+def test_borderline_clip_is_held():
+    result = diagnose(Job(inspection_id="SIM-TEST-0105"))
+    assert result["quality_level"] == "REVIEW" and result["review_required"]
+    assert any("音频" in reason for reason in result["reasons"])

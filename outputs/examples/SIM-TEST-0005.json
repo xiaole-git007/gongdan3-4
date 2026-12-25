@@ -1,0 +1,281 @@
+{
+  "inspection_id": "SIM-TEST-0005",
+  "product_info": {
+    "product_id": "P-SIM-TEST-0005",
+    "product_model": null,
+    "product_type": "铸件图像 × 水泵音频",
+    "batch_id": "SIM-test",
+    "pairing_type": "synthetic"
+  },
+  "inspection_time": "2026-01-01T00:00:40Z",
+  "generated_at": "2026-12-25T08:08:05.992511+00:00",
+  "run_id": "bbc78f77d4b74bc89ccf8f721bfa0b70",
+  "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。模拟 OK 建议，待人工确认。",
+  "visual_findings": [
+    {
+      "result": {
+        "sample_id": "D03_00598",
+        "dataset_id": "D03",
+        "task_type": "visual_inspection",
+        "model_version": "vision_v0.5",
+        "inspection_result": {
+          "status": "OK",
+          "defects": [],
+          "anomaly_score": null,
+          "confidence": 0.9974254062857704,
+          "threshold": 0.1540262997569806,
+          "measurements": [],
+          "visualization": "/results/432c60d4b19b411aa0fb1a27b7b641d8.png",
+          "heatmap": "/results/432c60d4b19b411aa0fb1a27b7b641d8-heat.png",
+          "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
+          "calibration_id": null,
+          "reference_source": null
+        },
+        "elapsed_ms": 59.0
+      },
+      "image": "11606fc17ae320da1cd2c60da129fed9e1979bd3540b3845076a7302005df217",
+      "heat": "fe859966242f3be556587938132e856d864baa53b2c601162c8f28807515ba59",
+      "vlm": {
+        "shape": "圆形构件",
+        "appearance": "未见明显异常",
+        "location": "无法确认",
+        "comparison": "方向一致",
+        "model": "qwen3-vl:2b",
+        "time": "2026-12-25T08:08:05.985226Z",
+        "key": "a542b45dddbea2031a1b9a169bd4b64c66008eff44e78e7e253c685c023129c0",
+        "prompt": "vision-1.0",
+        "cached": false,
+        "context": {
+          "task": "visual_inspection",
+          "sample": "D03_00598",
+          "product_model": null,
+          "boxes": [],
+          "cv_status": "OK"
+        }
+      }
+    }
+  ],
+  "measurement_findings": [
+    {
+      "inspection_id": "SIM-TEST-0005",
+      "product_id": "P-SIM-TEST-0005",
+      "batch_id": "SIM-test",
+      "timestamp": "2026-01-01T00:00:40Z",
+      "result_id": "DIM-SIM-TEST-0005",
+      "model_version": "fixture-v1",
+      "source": "fixed nominal fixture",
+      "measured_mm": 20.0,
+      "tolerance_min_mm": 19.9,
+      "tolerance_max_mm": 20.1
+    }
+  ],
+  "audio_findings": [
+    {
+      "sample_id": "D04_03619",
+      "prediction": {
+        "plain": 0.002110930858179927,
+        "secondary": 0.526524007320404,
+        "confidence_bin": "0_0",
+        "low_confidence": false,
+        "manual_review": false,
+        "status": "normal",
+        "raw_status": "normal",
+        "anomaly_score": 0.13321420550346375,
+        "threshold": 0.3971659541130066,
+        "confidence": 0.8571428571428571,
+        "confidence_support": 145,
+        "review_reasons": [],
+        "noise_floor": 0.025572095753118505
+      },
+      "model_version": "audio_v3.0",
+      "service_version": "3.2",
+      "segments": [
+        {
+          "start": 0,
+          "end": 10.0,
+          "score": 0.13321420550346375,
+          "plain": 0.002110930858179927,
+          "secondary": 0.526524007320404,
+          "confidence_bin": "0_0",
+          "low_confidence": false,
+          "manual_review": false,
+          "status": "normal",
+          "raw_status": "normal",
+          "anomaly_score": 0.13321420550346375,
+          "threshold": 0.3971659541130066,
+          "confidence": 0.8571428571428571,
+          "confidence_support": 145,
+          "review_reasons": [],
+          "noise_floor": 0.025572095753118505
+        }
+      ],
+      "wav": "8bfff8831e6766d0ae3c54461363ffdddc30534a7e349690332408ba0c579f9d"
+    }
+  ],
+  "fusion_result": {
+    "inspection_id": "SIM-TEST-0005",
+    "pairing_type": "synthetic",
+    "pair_version": "controlled-v1",
+    "rule_version": "rule-1.0",
+    "quality_status": "OK",
+    "visual_status": "OK",
+    "audio_status": "NORMAL",
+    "measurement_status": "OK",
+    "conflict_detected": false,
+    "manual_review": false,
+    "review_reason": "",
+    "rule": "R5 三项通过",
+    "weighted": {
+      "score": 0.0629844004305997,
+      "visual_weight": 0.5378059498297653,
+      "audio_weight": 0.4621940501702348
+    },
+    "raw": {
+      "inspection_id": "SIM-TEST-0005",
+      "product_id": "P-SIM-TEST-0005",
+      "batch_id": "SIM-test",
+      "timestamp": "2026-01-01T00:00:40Z",
+      "schema_version": "1.0",
+      "pairing_type": "synthetic",
+      "pair_version": "controlled-v1",
+      "visual": {
+        "inspection_id": "SIM-TEST-0005",
+        "product_id": "P-SIM-TEST-0005",
+        "batch_id": "SIM-test",
+        "timestamp": "2026-01-01T00:00:40Z",
+        "result_id": "D03_00598",
+        "model_version": "vision_v0.5",
+        "source": "datasets/D03/images/test/D03_00598.jpg",
+        "score": 0.0026342220205416607,
+        "threshold": 0.1540262997569806,
+        "confidence": 0.9973657779794584,
+        "manual_review": false,
+        "reasons": [],
+        "status": "OK"
+      },
+      "audio": {
+        "inspection_id": "SIM-TEST-0005",
+        "product_id": "P-SIM-TEST-0005",
+        "batch_id": "SIM-test",
+        "timestamp": "2026-01-01T00:00:40Z",
+        "result_id": "D04_03619",
+        "model_version": "audio_v3.0",
+        "source": "D04/D04_03619.wav",
+        "score": 0.13320747017860413,
+        "threshold": 0.3971659541130066,
+        "confidence": 0.8571428571428571,
+        "manual_review": false,
+        "reasons": [],
+        "status": "NORMAL"
+      },
+      "measurement": {
+        "inspection_id": "SIM-TEST-0005",
+        "product_id": "P-SIM-TEST-0005",
+        "batch_id": "SIM-test",
+        "timestamp": "2026-01-01T00:00:40Z",
+        "result_id": "DIM-SIM-TEST-0005",
+        "model_version": "fixture-v1",
+        "source": "fixed nominal fixture",
+        "measured_mm": 20.0,
+        "tolerance_min_mm": 19.9,
+        "tolerance_max_mm": 20.1
+      },
+      "evidence_id": null
+    }
+  },
+  "quality_level": "OK",
+  "possible_causes": [],
+  "evidence_sources": [
+    {
+      "id": "B-04",
+      "title": "01 · 质检业务与工位规则",
+      "section": "外观缺陷如何发现",
+      "location": "/2/items/4/4",
+      "text": "V04 叶轮不良 ｜ 铸造或加工异常 ｜ 样板比对 → ResNet 二分类 ｜ 仅 ok_front / def_front，留概率与图，不能推定裂纹位置",
+      "doc": "B",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "V-27",
+      "title": "03-1 · 视觉算法实测报告",
+      "section": "D03 铸件分类阈值",
+      "location": "L40-L40",
+      "text": "首轮对比后增加验证集校准步骤，脚本仅使用 1277 张验证图，最大化偏重召回的 F2，阈值 0.1540263，验证 F2 约 0.996。同批复测从 [[80,0],[1,79]] 到 [[80,0],[0,80]]。此为已观察测试集的复测，仍需全新盲测。界面显示被判类别的概率，阈值作用于 NG 概率。全局均值池化接线性层时，类别 logit 对通道的梯度等于通道权重除以空间面积，据此直接计算 Grad-CAM。该图仅解释分类关注区域。",
+      "doc": "V",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "C-37",
+      "title": "03-3 · 模拟案例分析",
+      "section": "模拟配对边界",
+      "location": "L4-L4",
+      "text": "本轮验证接口、规则、冲突处理和模拟配对训练流程。可核实的同产品同步事件为 0，真实效果、真实 M01 及产线放行能力均未验证。D03 是铸件，D04 是水泵，不能据此说明两者共同描述某台设备。上游模型冻结，本轮重新训练投影和三个分类头。",
+      "doc": "C",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "C-38",
+      "title": "03-3 · 模拟案例分析",
+      "section": "固定模拟尺寸",
+      "location": "L7-L7",
+      "text": "controlled-v1 在工单 03-1 既有 train / val / test 内分别取图。工单 03-2 的 id_00、id_02 训练，id_04 验证，id_06 留出。仅用原始 D04，未加噪。分组内按版本与编号摘要稳定排序，音频正常、异常各自交替匹配视觉两类，用完某类后才取另一类。每个原样本仅用一次，按 RGB 和 PCM 哈希查重。未入选 3,925 个编号保存在 datasets/quarantine.json。模拟时间、产品、批次和固定合格尺寸 20±0.1 mm 均为构造条件。联合标签取两项原标注的逻辑或，尺寸不参与训练。真实清单单独存放。",
+      "doc": "C",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "B-13",
+      "title": "01 · 质检业务与工位规则",
+      "section": "尺寸超差与声音异常",
+      "location": "/3/items/5/4",
+      "text": "A04 水泵异常／失衡嫌疑 ｜ 稳态比听、检查转速 ｜ 同工况评分，高分锁件，复测及拆检后定因 ｜ 转速、负载、音段与工单",
+      "doc": "B",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "A-31",
+      "title": "03-2 · 水泵声音检测接口",
+      "section": "音频异常分数阈值",
+      "location": "L9-L12",
+      "text": "aᵢ = sigmoid(普通 CNN 输出)，bᵢ = sigmoid(标准化 CNN 输出) pᵢ = 0.75 × aᵢ + 0.25 × bᵢ p = maxᵢ pᵢ，t = 0.3971659541130066 raw_status = abnormal 当且仅当 p ≥ t，否则为 normal。",
+      "doc": "A",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "B-23",
+      "title": "01 · 质检业务与工位规则",
+      "section": "尺寸超差与声音异常",
+      "location": "/3/items/6",
+      "text": "!削波、静音、采集丢帧或工况未知均标为无效输入，重新采集。公开水泵异常标签不能直接用作故障根因。",
+      "doc": "B",
+      "version": "kb-1.1"
+    },
+    {
+      "id": "F-36",
+      "title": "03-3 · 融合规则手册",
+      "section": "融合判定与冲突",
+      "location": "L16-L16",
+      "text": "R1 关键尺寸超差拦截。R2/R3 视觉可信 NG 拦截。R4 模态缺失、置信为空或低于 0.60、上游拒识或单独音频异常时暂停。R5 三项满足才 OK。冲突和低置信独立置 manual_review，即使质量状态 NG 也需人工处理。加权分 (wᵥqᵥ+wₐqₐ)/(wᵥ+wₐ)，w 为配置先验乘置信，空置信取零，缺一路或分母为零不输出加权。仅为实验参考。",
+      "doc": "F",
+      "version": "kb-1.1"
+    }
+  ],
+  "confidence_score": 0.8571428571428571,
+  "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。核对转速和负载，同工况复听复测。",
+  "review_required": true,
+  "reasons": [
+    "仅模拟配对，禁止生产放行",
+    "校准未达到自动建议条件"
+  ],
+  "versions": {
+    "report": "1.0",
+    "workflow": "graph-1.0",
+    "knowledge": "kb-1.1",
+    "vlm": "qwen3-vl:2b",
+    "visual": "vision_v0.5",
+    "audio": "audio_v3.0",
+    "measurement": "fixture-v1",
+    "fusion": "rule-1.0",
+    "prompt": "vision-1.0"
+  },
+  "review_history": []
+}

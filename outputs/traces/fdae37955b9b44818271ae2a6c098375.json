@@ -1,10 +1,10 @@
 [
   {
     "node": "intake",
-    "time": "2026-12-25T07:08:45.432895+00:00",
+    "time": "2026-12-25T08:08:00.213625+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -19,10 +19,10 @@
   },
   {
     "node": "identity",
-    "time": "2026-12-25T07:08:45.433935+00:00",
+    "time": "2026-12-25T08:08:00.214624+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -32,49 +32,49 @@
     },
     "output": {
       "raw": {
-        "inspection_id": "SIM-TEST-0105",
-        "product_id": "P-SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
+        "product_id": "P-SIM-TEST-0125",
         "batch_id": "SIM-test",
-        "timestamp": "2026-01-01T00:17:20Z",
+        "timestamp": "2026-01-01T00:20:40Z",
         "schema_version": "1.0",
         "pairing_type": "synthetic",
         "pair_version": "controlled-v1",
         "visual": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "D03_00697",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "D03_00709",
           "model_version": "vision_v0.5",
-          "source": "datasets/D03/images/test/D03_00697.jpg",
-          "score": 9.326866414667489e-06,
+          "source": "datasets/D03/images/test/D03_00709.jpg",
+          "score": 0.009567965196159586,
           "threshold": 0.1540262997569806,
-          "confidence": 0.9999906731335854,
+          "confidence": 0.9904320348038405,
           "manual_review": false,
           "reasons": [],
           "status": "OK"
         },
         "audio": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "D04_03547",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "D04_03104",
           "model_version": "audio_v3.0",
-          "source": "D04/D04_03547.wav",
-          "score": 0.34500542283058167,
+          "source": "D04/D04_03104.wav",
+          "score": 0.9952529668807983,
           "threshold": 0.3971659541130066,
-          "confidence": 0.9196787148594378,
+          "confidence": 0.65,
           "manual_review": false,
           "reasons": [],
-          "status": "NORMAL"
+          "status": "ABNORMAL"
         },
         "measurement": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "DIM-SIM-TEST-0105",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "DIM-SIM-TEST-0125",
           "model_version": "fixture-v1",
           "source": "fixed nominal fixture",
           "measured_mm": 20.0,
@@ -83,25 +83,25 @@
         },
         "evidence_id": null
       },
-      "inspection_id": "SIM-TEST-0105",
+      "inspection_id": "SIM-TEST-0125",
       "pairing_type": "synthetic",
       "pair_version": "controlled-v1",
       "rule_version": "rule-1.0",
-      "quality_status": "OK",
-      "review_reason": "",
-      "conflict_detected": false,
-      "manual_review": false,
-      "rule": "R5 三项通过",
+      "quality_status": "REVIEW",
+      "review_reason": "视觉与音频结论冲突",
+      "conflict_detected": true,
+      "manual_review": true,
+      "rule": "R4 证据待核",
       "measurement_status": "OK"
     },
     "exception": null
   },
   {
     "node": "visual",
-    "time": "2026-12-25T07:08:45.433935+00:00",
+    "time": "2026-12-25T08:08:00.227631+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -112,7 +112,7 @@
     },
     "output": {
       "result": {
-        "sample_id": "D03_00697",
+        "sample_id": "D03_00709",
         "dataset_id": "D03",
         "task_type": "visual_inspection",
         "model_version": "vision_v0.5",
@@ -120,28 +120,28 @@
           "status": "OK",
           "defects": [],
           "anomaly_score": null,
-          "confidence": 0.99999093348051,
+          "confidence": 0.98990623277403,
           "threshold": 0.1540262997569806,
           "measurements": [],
-          "visualization": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e.png",
-          "heatmap": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e-heat.png",
+          "visualization": "/results/132022559759485c964110ce8f057f1e.png",
+          "heatmap": "/results/132022559759485c964110ce8f057f1e-heat.png",
           "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
           "calibration_id": null,
           "reference_source": null
         },
-        "elapsed_ms": 15.3
+        "elapsed_ms": 45.4
       },
-      "image": "1ced12866e318fa73316883bd0a9b7928e48c02df38563cdf0c5619ba508ec39",
-      "heat": "9aac92e91fd73fb09f0101340233c9606c75a1501323c9a10ca13c7cc27c4365"
+      "image": "2a35ebe4b503990a5be4464668969159e62c9408cae2f6d3c1852f62edae5cea",
+      "heat": "e65a970cdffc1eca2d2c985b1555f25852d67471927d96034246c614404afb81"
     },
     "exception": null
   },
   {
     "node": "measurement",
-    "time": "2026-12-25T07:08:45.435923+00:00",
+    "time": "2026-12-25T08:08:00.244631+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -152,11 +152,11 @@
       ]
     },
     "output": {
-      "inspection_id": "SIM-TEST-0105",
-      "product_id": "P-SIM-TEST-0105",
+      "inspection_id": "SIM-TEST-0125",
+      "product_id": "P-SIM-TEST-0125",
       "batch_id": "SIM-test",
-      "timestamp": "2026-01-01T00:17:20Z",
-      "result_id": "DIM-SIM-TEST-0105",
+      "timestamp": "2026-01-01T00:20:40Z",
+      "result_id": "DIM-SIM-TEST-0125",
       "model_version": "fixture-v1",
       "source": "fixed nominal fixture",
       "measured_mm": 20.0,
@@ -167,10 +167,10 @@
   },
   {
     "node": "audio",
-    "time": "2026-12-25T07:08:45.436953+00:00",
+    "time": "2026-12-25T08:08:00.245625+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -182,54 +182,54 @@
       ]
     },
     "output": {
-      "sample_id": "D04_03547",
+      "sample_id": "D04_03104",
       "prediction": {
-        "plain": 0.22940117120742798,
-        "secondary": 0.6921122074127197,
-        "confidence_bin": "0_1",
+        "plain": 0.9999432563781738,
+        "secondary": 0.9811829328536987,
+        "confidence_bin": "1_4",
         "low_confidence": false,
         "manual_review": false,
-        "status": "normal",
-        "raw_status": "normal",
-        "anomaly_score": 0.3450789451599121,
+        "status": "abnormal",
+        "raw_status": "abnormal",
+        "anomaly_score": 0.9952532052993774,
         "threshold": 0.3971659541130066,
-        "confidence": 0.9196787148594378,
-        "confidence_support": 247,
+        "confidence": 0.65,
+        "confidence_support": 38,
         "review_reasons": [],
-        "noise_floor": 0.002238508952073252
+        "noise_floor": 0.21254559685980842
       },
       "model_version": "audio_v3.0",
-      "service_version": "3.1",
+      "service_version": "3.2",
       "segments": [
         {
           "start": 0,
           "end": 10.0,
-          "score": 0.3450789451599121,
-          "plain": 0.22940117120742798,
-          "secondary": 0.6921122074127197,
-          "confidence_bin": "0_1",
+          "score": 0.9952532052993774,
+          "plain": 0.9999432563781738,
+          "secondary": 0.9811829328536987,
+          "confidence_bin": "1_4",
           "low_confidence": false,
           "manual_review": false,
-          "status": "normal",
-          "raw_status": "normal",
-          "anomaly_score": 0.3450789451599121,
+          "status": "abnormal",
+          "raw_status": "abnormal",
+          "anomaly_score": 0.9952532052993774,
           "threshold": 0.3971659541130066,
-          "confidence": 0.9196787148594378,
-          "confidence_support": 247,
+          "confidence": 0.65,
+          "confidence_support": 38,
           "review_reasons": [],
-          "noise_floor": 0.002238508952073252
+          "noise_floor": 0.21254559685980842
         }
       ],
-      "wav": "7f49200f2f806ecfedf2ad780587b4fe26960e2f37038fab3c8b1bc4a04e99c5"
+      "wav": "805273fc1b7d6f7b49471b2127af1ba96b4f67bd7eeaa101427b817e73ae8b5a"
     },
     "exception": null
   },
   {
     "node": "fusion",
-    "time": "2026-12-25T07:08:45.437906+00:00",
+    "time": "2026-12-25T08:08:00.254696+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -242,67 +242,67 @@
       ]
     },
     "output": {
-      "inspection_id": "SIM-TEST-0105",
+      "inspection_id": "SIM-TEST-0125",
       "pairing_type": "synthetic",
       "pair_version": "controlled-v1",
       "rule_version": "rule-1.0",
-      "quality_status": "OK",
+      "quality_status": "REVIEW",
       "visual_status": "OK",
-      "audio_status": "NORMAL",
+      "audio_status": "ABNORMAL",
       "measurement_status": "OK",
-      "conflict_detected": false,
-      "manual_review": false,
-      "review_reason": "",
-      "rule": "R5 三项通过",
+      "conflict_detected": true,
+      "manual_review": true,
+      "review_reason": "视觉与音频结论冲突",
+      "rule": "R4 证据待核",
       "weighted": {
-        "score": 0.16529068632986074,
-        "visual_weight": 0.520918174446203,
-        "audio_weight": 0.479081825553797
+        "score": 0.40013291241851023,
+        "visual_weight": 0.6037629196398097,
+        "audio_weight": 0.39623708036019045
       },
       "raw": {
-        "inspection_id": "SIM-TEST-0105",
-        "product_id": "P-SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
+        "product_id": "P-SIM-TEST-0125",
         "batch_id": "SIM-test",
-        "timestamp": "2026-01-01T00:17:20Z",
+        "timestamp": "2026-01-01T00:20:40Z",
         "schema_version": "1.0",
         "pairing_type": "synthetic",
         "pair_version": "controlled-v1",
         "visual": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "D03_00697",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "D03_00709",
           "model_version": "vision_v0.5",
-          "source": "datasets/D03/images/test/D03_00697.jpg",
-          "score": 9.326866414667489e-06,
+          "source": "datasets/D03/images/test/D03_00709.jpg",
+          "score": 0.009567965196159586,
           "threshold": 0.1540262997569806,
-          "confidence": 0.9999906731335854,
+          "confidence": 0.9904320348038405,
           "manual_review": false,
           "reasons": [],
           "status": "OK"
         },
         "audio": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "D04_03547",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "D04_03104",
           "model_version": "audio_v3.0",
-          "source": "D04/D04_03547.wav",
-          "score": 0.34500542283058167,
+          "source": "D04/D04_03104.wav",
+          "score": 0.9952529668807983,
           "threshold": 0.3971659541130066,
-          "confidence": 0.9196787148594378,
+          "confidence": 0.65,
           "manual_review": false,
           "reasons": [],
-          "status": "NORMAL"
+          "status": "ABNORMAL"
         },
         "measurement": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "DIM-SIM-TEST-0105",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "DIM-SIM-TEST-0125",
           "model_version": "fixture-v1",
           "source": "fixed nominal fixture",
           "measured_mm": 20.0,
@@ -316,10 +316,10 @@
   },
   {
     "node": "observation",
-    "time": "2026-12-25T07:08:45.438831+00:00",
+    "time": "2026-12-25T08:08:00.255713+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -334,17 +334,17 @@
     },
     "output": {
       "shape": "圆形构件",
-      "appearance": "未见明显异常",
-      "location": "无法确认",
-      "comparison": "方向一致",
+      "appearance": "局部明暗差异",
+      "location": "中央",
+      "comparison": "需核对",
       "model": "qwen3-vl:2b",
-      "time": "2026-12-25T07:02:35.3850546Z",
-      "key": "ff0d39e99f0149293e385baefafec792f21036d6108c6f45c1975afc13d9b976",
+      "time": "2026-12-25T07:02:28.6157019Z",
+      "key": "d08f1ccfa81b8c09dce78c00daa7a5ad2ac2e04ec5fcbed467de07e2d746cb53",
       "prompt": "vision-1.0",
       "cached": true,
       "context": {
         "task": "visual_inspection",
-        "sample": "D03_00697",
+        "sample": "D03_00709",
         "product_model": null,
         "boxes": [],
         "cv_status": "OK"
@@ -354,10 +354,10 @@
   },
   {
     "node": "retrieval",
-    "time": "2026-12-25T07:08:45.440827+00:00",
+    "time": "2026-12-25T08:08:00.257692+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -525,10 +525,10 @@
   },
   {
     "node": "assessment",
-    "time": "2026-12-25T07:08:45.441827+00:00",
+    "time": "2026-12-25T08:08:00.258693+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -544,23 +544,23 @@
       ]
     },
     "output": {
-      "inspection_id": "SIM-TEST-0105",
-      "run_id": "ea1da6a16adc4aed9e0f346de539b627",
-      "inspection_time": "2026-01-01T00:17:20Z",
-      "generated_at": "2026-12-25T07:08:45.441827+00:00",
+      "inspection_id": "SIM-TEST-0125",
+      "run_id": "fdae37955b9b44818271ae2a6c098375",
+      "inspection_time": "2026-01-01T00:20:40Z",
+      "generated_at": "2026-12-25T08:08:00.258693+00:00",
       "product_info": {
-        "product_id": "P-SIM-TEST-0105",
+        "product_id": "P-SIM-TEST-0125",
         "product_model": null,
         "batch_id": "SIM-test",
         "product_type": "铸件图像 × 水泵音频",
         "pairing_type": "synthetic"
       },
-      "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。模拟 OK 建议，待人工确认。",
-      "quality_level": "OK",
+      "inspection_summary": "外观分类正常。模拟尺寸在公差内。原始音频判异常，故障原因无法确认。视觉与音频冲突，暂停判定。",
+      "quality_level": "REVIEW",
       "visual_findings": [
         {
           "result": {
-            "sample_id": "D03_00697",
+            "sample_id": "D03_00709",
             "dataset_id": "D03",
             "task_type": "visual_inspection",
             "model_version": "vision_v0.5",
@@ -568,32 +568,32 @@
               "status": "OK",
               "defects": [],
               "anomaly_score": null,
-              "confidence": 0.99999093348051,
+              "confidence": 0.98990623277403,
               "threshold": 0.1540262997569806,
               "measurements": [],
-              "visualization": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e.png",
-              "heatmap": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e-heat.png",
+              "visualization": "/results/132022559759485c964110ce8f057f1e.png",
+              "heatmap": "/results/132022559759485c964110ce8f057f1e-heat.png",
               "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
               "calibration_id": null,
               "reference_source": null
             },
-            "elapsed_ms": 15.3
+            "elapsed_ms": 45.4
           },
-          "image": "1ced12866e318fa73316883bd0a9b7928e48c02df38563cdf0c5619ba508ec39",
-          "heat": "9aac92e91fd73fb09f0101340233c9606c75a1501323c9a10ca13c7cc27c4365",
+          "image": "2a35ebe4b503990a5be4464668969159e62c9408cae2f6d3c1852f62edae5cea",
+          "heat": "e65a970cdffc1eca2d2c985b1555f25852d67471927d96034246c614404afb81",
           "vlm": {
             "shape": "圆形构件",
-            "appearance": "未见明显异常",
-            "location": "无法确认",
-            "comparison": "方向一致",
+            "appearance": "局部明暗差异",
+            "location": "中央",
+            "comparison": "需核对",
             "model": "qwen3-vl:2b",
-            "time": "2026-12-25T07:02:35.3850546Z",
-            "key": "ff0d39e99f0149293e385baefafec792f21036d6108c6f45c1975afc13d9b976",
+            "time": "2026-12-25T07:02:28.6157019Z",
+            "key": "d08f1ccfa81b8c09dce78c00daa7a5ad2ac2e04ec5fcbed467de07e2d746cb53",
             "prompt": "vision-1.0",
             "cached": true,
             "context": {
               "task": "visual_inspection",
-              "sample": "D03_00697",
+              "sample": "D03_00709",
               "product_model": null,
               "boxes": [],
               "cv_status": "OK"
@@ -603,11 +603,11 @@
       ],
       "measurement_findings": [
         {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "DIM-SIM-TEST-0105",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "DIM-SIM-TEST-0125",
           "model_version": "fixture-v1",
           "source": "fixed nominal fixture",
           "measured_mm": 20.0,
@@ -617,109 +617,109 @@
       ],
       "audio_findings": [
         {
-          "sample_id": "D04_03547",
+          "sample_id": "D04_03104",
           "prediction": {
-            "plain": 0.22940117120742798,
-            "secondary": 0.6921122074127197,
-            "confidence_bin": "0_1",
+            "plain": 0.9999432563781738,
+            "secondary": 0.9811829328536987,
+            "confidence_bin": "1_4",
             "low_confidence": false,
             "manual_review": false,
-            "status": "normal",
-            "raw_status": "normal",
-            "anomaly_score": 0.3450789451599121,
+            "status": "abnormal",
+            "raw_status": "abnormal",
+            "anomaly_score": 0.9952532052993774,
             "threshold": 0.3971659541130066,
-            "confidence": 0.9196787148594378,
-            "confidence_support": 247,
+            "confidence": 0.65,
+            "confidence_support": 38,
             "review_reasons": [],
-            "noise_floor": 0.002238508952073252
+            "noise_floor": 0.21254559685980842
           },
           "model_version": "audio_v3.0",
-          "service_version": "3.1",
+          "service_version": "3.2",
           "segments": [
             {
               "start": 0,
               "end": 10.0,
-              "score": 0.3450789451599121,
-              "plain": 0.22940117120742798,
-              "secondary": 0.6921122074127197,
-              "confidence_bin": "0_1",
+              "score": 0.9952532052993774,
+              "plain": 0.9999432563781738,
+              "secondary": 0.9811829328536987,
+              "confidence_bin": "1_4",
               "low_confidence": false,
               "manual_review": false,
-              "status": "normal",
-              "raw_status": "normal",
-              "anomaly_score": 0.3450789451599121,
+              "status": "abnormal",
+              "raw_status": "abnormal",
+              "anomaly_score": 0.9952532052993774,
               "threshold": 0.3971659541130066,
-              "confidence": 0.9196787148594378,
-              "confidence_support": 247,
+              "confidence": 0.65,
+              "confidence_support": 38,
               "review_reasons": [],
-              "noise_floor": 0.002238508952073252
+              "noise_floor": 0.21254559685980842
             }
           ],
-          "wav": "7f49200f2f806ecfedf2ad780587b4fe26960e2f37038fab3c8b1bc4a04e99c5"
+          "wav": "805273fc1b7d6f7b49471b2127af1ba96b4f67bd7eeaa101427b817e73ae8b5a"
         }
       ],
       "fusion_result": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "pairing_type": "synthetic",
         "pair_version": "controlled-v1",
         "rule_version": "rule-1.0",
-        "quality_status": "OK",
+        "quality_status": "REVIEW",
         "visual_status": "OK",
-        "audio_status": "NORMAL",
+        "audio_status": "ABNORMAL",
         "measurement_status": "OK",
-        "conflict_detected": false,
-        "manual_review": false,
-        "review_reason": "",
-        "rule": "R5 三项通过",
+        "conflict_detected": true,
+        "manual_review": true,
+        "review_reason": "视觉与音频结论冲突",
+        "rule": "R4 证据待核",
         "weighted": {
-          "score": 0.16529068632986074,
-          "visual_weight": 0.520918174446203,
-          "audio_weight": 0.479081825553797
+          "score": 0.40013291241851023,
+          "visual_weight": 0.6037629196398097,
+          "audio_weight": 0.39623708036019045
         },
         "raw": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
+          "timestamp": "2026-01-01T00:20:40Z",
           "schema_version": "1.0",
           "pairing_type": "synthetic",
           "pair_version": "controlled-v1",
           "visual": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "D03_00697",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "D03_00709",
             "model_version": "vision_v0.5",
-            "source": "datasets/D03/images/test/D03_00697.jpg",
-            "score": 9.326866414667489e-06,
+            "source": "datasets/D03/images/test/D03_00709.jpg",
+            "score": 0.009567965196159586,
             "threshold": 0.1540262997569806,
-            "confidence": 0.9999906731335854,
+            "confidence": 0.9904320348038405,
             "manual_review": false,
             "reasons": [],
             "status": "OK"
           },
           "audio": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "D04_03547",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "D04_03104",
             "model_version": "audio_v3.0",
-            "source": "D04/D04_03547.wav",
-            "score": 0.34500542283058167,
+            "source": "D04/D04_03104.wav",
+            "score": 0.9952529668807983,
             "threshold": 0.3971659541130066,
-            "confidence": 0.9196787148594378,
+            "confidence": 0.65,
             "manual_review": false,
             "reasons": [],
-            "status": "NORMAL"
+            "status": "ABNORMAL"
           },
           "measurement": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "DIM-SIM-TEST-0105",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "DIM-SIM-TEST-0125",
             "model_version": "fixture-v1",
             "source": "fixed nominal fixture",
             "measured_mm": 20.0,
@@ -804,10 +804,12 @@
           "version": "kb-1.1"
         }
       ],
-      "confidence_score": 0.9196787148594378,
+      "confidence_score": 0.65,
       "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。核对转速和负载，同工况复听复测。",
       "review_required": true,
       "reasons": [
+        "视觉辅助解释须核对",
+        "视觉与音频结论冲突",
         "仅模拟配对，禁止生产放行",
         "校准未达到自动建议条件"
       ],
@@ -828,10 +830,10 @@
   },
   {
     "node": "validation",
-    "time": "2026-12-25T07:08:45.442827+00:00",
+    "time": "2026-12-25T08:08:00.260692+00:00",
     "input": {
       "job": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "live": false,
         "note": ""
       },
@@ -848,22 +850,22 @@
       ]
     },
     "output": {
-      "inspection_id": "SIM-TEST-0105",
+      "inspection_id": "SIM-TEST-0125",
       "product_info": {
-        "product_id": "P-SIM-TEST-0105",
+        "product_id": "P-SIM-TEST-0125",
         "product_model": null,
         "product_type": "铸件图像 × 水泵音频",
         "batch_id": "SIM-test",
         "pairing_type": "synthetic"
       },
-      "inspection_time": "2026-01-01T00:17:20Z",
-      "generated_at": "2026-12-25T07:08:45.441827+00:00",
-      "run_id": "ea1da6a16adc4aed9e0f346de539b627",
-      "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。模拟 OK 建议，待人工确认。",
+      "inspection_time": "2026-01-01T00:20:40Z",
+      "generated_at": "2026-12-25T08:08:00.258693+00:00",
+      "run_id": "fdae37955b9b44818271ae2a6c098375",
+      "inspection_summary": "外观分类正常。模拟尺寸在公差内。原始音频判异常，故障原因无法确认。视觉与音频冲突，暂停判定。",
       "visual_findings": [
         {
           "result": {
-            "sample_id": "D03_00697",
+            "sample_id": "D03_00709",
             "dataset_id": "D03",
             "task_type": "visual_inspection",
             "model_version": "vision_v0.5",
@@ -871,32 +873,32 @@
               "status": "OK",
               "defects": [],
               "anomaly_score": null,
-              "confidence": 0.99999093348051,
+              "confidence": 0.98990623277403,
               "threshold": 0.1540262997569806,
               "measurements": [],
-              "visualization": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e.png",
-              "heatmap": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e-heat.png",
+              "visualization": "/results/132022559759485c964110ce8f057f1e.png",
+              "heatmap": "/results/132022559759485c964110ce8f057f1e-heat.png",
               "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
               "calibration_id": null,
               "reference_source": null
             },
-            "elapsed_ms": 15.3
+            "elapsed_ms": 45.4
           },
-          "image": "1ced12866e318fa73316883bd0a9b7928e48c02df38563cdf0c5619ba508ec39",
-          "heat": "9aac92e91fd73fb09f0101340233c9606c75a1501323c9a10ca13c7cc27c4365",
+          "image": "2a35ebe4b503990a5be4464668969159e62c9408cae2f6d3c1852f62edae5cea",
+          "heat": "e65a970cdffc1eca2d2c985b1555f25852d67471927d96034246c614404afb81",
           "vlm": {
             "shape": "圆形构件",
-            "appearance": "未见明显异常",
-            "location": "无法确认",
-            "comparison": "方向一致",
+            "appearance": "局部明暗差异",
+            "location": "中央",
+            "comparison": "需核对",
             "model": "qwen3-vl:2b",
-            "time": "2026-12-25T07:02:35.3850546Z",
-            "key": "ff0d39e99f0149293e385baefafec792f21036d6108c6f45c1975afc13d9b976",
+            "time": "2026-12-25T07:02:28.6157019Z",
+            "key": "d08f1ccfa81b8c09dce78c00daa7a5ad2ac2e04ec5fcbed467de07e2d746cb53",
             "prompt": "vision-1.0",
             "cached": true,
             "context": {
               "task": "visual_inspection",
-              "sample": "D03_00697",
+              "sample": "D03_00709",
               "product_model": null,
               "boxes": [],
               "cv_status": "OK"
@@ -906,11 +908,11 @@
       ],
       "measurement_findings": [
         {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
-          "result_id": "DIM-SIM-TEST-0105",
+          "timestamp": "2026-01-01T00:20:40Z",
+          "result_id": "DIM-SIM-TEST-0125",
           "model_version": "fixture-v1",
           "source": "fixed nominal fixture",
           "measured_mm": 20.0,
@@ -920,109 +922,109 @@
       ],
       "audio_findings": [
         {
-          "sample_id": "D04_03547",
+          "sample_id": "D04_03104",
           "prediction": {
-            "plain": 0.22940117120742798,
-            "secondary": 0.6921122074127197,
-            "confidence_bin": "0_1",
+            "plain": 0.9999432563781738,
+            "secondary": 0.9811829328536987,
+            "confidence_bin": "1_4",
             "low_confidence": false,
             "manual_review": false,
-            "status": "normal",
-            "raw_status": "normal",
-            "anomaly_score": 0.3450789451599121,
+            "status": "abnormal",
+            "raw_status": "abnormal",
+            "anomaly_score": 0.9952532052993774,
             "threshold": 0.3971659541130066,
-            "confidence": 0.9196787148594378,
-            "confidence_support": 247,
+            "confidence": 0.65,
+            "confidence_support": 38,
             "review_reasons": [],
-            "noise_floor": 0.002238508952073252
+            "noise_floor": 0.21254559685980842
           },
           "model_version": "audio_v3.0",
-          "service_version": "3.1",
+          "service_version": "3.2",
           "segments": [
             {
               "start": 0,
               "end": 10.0,
-              "score": 0.3450789451599121,
-              "plain": 0.22940117120742798,
-              "secondary": 0.6921122074127197,
-              "confidence_bin": "0_1",
+              "score": 0.9952532052993774,
+              "plain": 0.9999432563781738,
+              "secondary": 0.9811829328536987,
+              "confidence_bin": "1_4",
               "low_confidence": false,
               "manual_review": false,
-              "status": "normal",
-              "raw_status": "normal",
-              "anomaly_score": 0.3450789451599121,
+              "status": "abnormal",
+              "raw_status": "abnormal",
+              "anomaly_score": 0.9952532052993774,
               "threshold": 0.3971659541130066,
-              "confidence": 0.9196787148594378,
-              "confidence_support": 247,
+              "confidence": 0.65,
+              "confidence_support": 38,
               "review_reasons": [],
-              "noise_floor": 0.002238508952073252
+              "noise_floor": 0.21254559685980842
             }
           ],
-          "wav": "7f49200f2f806ecfedf2ad780587b4fe26960e2f37038fab3c8b1bc4a04e99c5"
+          "wav": "805273fc1b7d6f7b49471b2127af1ba96b4f67bd7eeaa101427b817e73ae8b5a"
         }
       ],
       "fusion_result": {
-        "inspection_id": "SIM-TEST-0105",
+        "inspection_id": "SIM-TEST-0125",
         "pairing_type": "synthetic",
         "pair_version": "controlled-v1",
         "rule_version": "rule-1.0",
-        "quality_status": "OK",
+        "quality_status": "REVIEW",
         "visual_status": "OK",
-        "audio_status": "NORMAL",
+        "audio_status": "ABNORMAL",
         "measurement_status": "OK",
-        "conflict_detected": false,
-        "manual_review": false,
-        "review_reason": "",
-        "rule": "R5 三项通过",
+        "conflict_detected": true,
+        "manual_review": true,
+        "review_reason": "视觉与音频结论冲突",
+        "rule": "R4 证据待核",
         "weighted": {
-          "score": 0.16529068632986074,
-          "visual_weight": 0.520918174446203,
-          "audio_weight": 0.479081825553797
+          "score": 0.40013291241851023,
+          "visual_weight": 0.6037629196398097,
+          "audio_weight": 0.39623708036019045
         },
         "raw": {
-          "inspection_id": "SIM-TEST-0105",
-          "product_id": "P-SIM-TEST-0105",
+          "inspection_id": "SIM-TEST-0125",
+          "product_id": "P-SIM-TEST-0125",
           "batch_id": "SIM-test",
-          "timestamp": "2026-01-01T00:17:20Z",
+          "timestamp": "2026-01-01T00:20:40Z",
           "schema_version": "1.0",
           "pairing_type": "synthetic",
           "pair_version": "controlled-v1",
           "visual": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "D03_00697",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "D03_00709",
             "model_version": "vision_v0.5",
-            "source": "datasets/D03/images/test/D03_00697.jpg",
-            "score": 9.326866414667489e-06,
+            "source": "datasets/D03/images/test/D03_00709.jpg",
+            "score": 0.009567965196159586,
             "threshold": 0.1540262997569806,
-            "confidence": 0.9999906731335854,
+            "confidence": 0.9904320348038405,
             "manual_review": false,
             "reasons": [],
             "status": "OK"
           },
           "audio": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "D04_03547",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "D04_03104",
             "model_version": "audio_v3.0",
-            "source": "D04/D04_03547.wav",
-            "score": 0.34500542283058167,
+            "source": "D04/D04_03104.wav",
+            "score": 0.9952529668807983,
             "threshold": 0.3971659541130066,
-            "confidence": 0.9196787148594378,
+            "confidence": 0.65,
             "manual_review": false,
             "reasons": [],
-            "status": "NORMAL"
+            "status": "ABNORMAL"
           },
           "measurement": {
-            "inspection_id": "SIM-TEST-0105",
-            "product_id": "P-SIM-TEST-0105",
+            "inspection_id": "SIM-TEST-0125",
+            "product_id": "P-SIM-TEST-0125",
             "batch_id": "SIM-test",
-            "timestamp": "2026-01-01T00:17:20Z",
-            "result_id": "DIM-SIM-TEST-0105",
+            "timestamp": "2026-01-01T00:20:40Z",
+            "result_id": "DIM-SIM-TEST-0125",
             "model_version": "fixture-v1",
             "source": "fixed nominal fixture",
             "measured_mm": 20.0,
@@ -1032,7 +1034,7 @@
           "evidence_id": null
         }
       },
-      "quality_level": "OK",
+      "quality_level": "REVIEW",
       "possible_causes": [],
       "evidence_sources": [
         {
@@ -1108,10 +1110,12 @@
           "version": "kb-1.1"
         }
       ],
-      "confidence_score": 0.9196787148594378,
+      "confidence_score": 0.65,
       "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。核对转速和负载，同工况复听复测。",
       "review_required": true,
       "reasons": [
+        "视觉辅助解释须核对",
+        "视觉与音频结论冲突",
         "仅模拟配对，禁止生产放行",
         "校准未达到自动建议条件"
       ],

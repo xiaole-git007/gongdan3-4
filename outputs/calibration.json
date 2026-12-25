@@ -4,87 +4,87 @@
   "grid": [
     {
       "t": 0.8,
-      "n": 184,
-      "coverage": 0.22942643391521197,
-      "correct": 165,
-      "accuracy": 0.8967391304347826
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.81,
-      "n": 184,
-      "coverage": 0.22942643391521197,
-      "correct": 165,
-      "accuracy": 0.8967391304347826
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.82,
-      "n": 184,
-      "coverage": 0.22942643391521197,
-      "correct": 165,
-      "accuracy": 0.8967391304347826
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.83,
-      "n": 184,
-      "coverage": 0.22942643391521197,
-      "correct": 165,
-      "accuracy": 0.8967391304347826
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.84,
-      "n": 184,
-      "coverage": 0.22942643391521197,
-      "correct": 165,
-      "accuracy": 0.8967391304347826
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.85,
-      "n": 183,
-      "coverage": 0.2281795511221945,
-      "correct": 165,
-      "accuracy": 0.9016393442622951
+      "n": 64,
+      "coverage": 0.0798004987531172,
+      "correct": 54,
+      "accuracy": 0.84375
     },
     {
       "t": 0.86,
-      "n": 119,
-      "coverage": 0.1483790523690773,
-      "correct": 111,
-      "accuracy": 0.9327731092436975
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.87,
-      "n": 119,
-      "coverage": 0.1483790523690773,
-      "correct": 111,
-      "accuracy": 0.9327731092436975
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.88,
-      "n": 119,
-      "coverage": 0.1483790523690773,
-      "correct": 111,
-      "accuracy": 0.9327731092436975
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.89,
-      "n": 119,
-      "coverage": 0.1483790523690773,
-      "correct": 111,
-      "accuracy": 0.9327731092436975
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.9,
-      "n": 119,
-      "coverage": 0.1483790523690773,
-      "correct": 111,
-      "accuracy": 0.9327731092436975
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.91,
-      "n": 117,
-      "coverage": 0.14588528678304238,
-      "correct": 109,
-      "accuracy": 0.9316239316239316
+      "n": 0,
+      "coverage": 0.0,
+      "correct": 0,
+      "accuracy": null
     },
     {
       "t": 0.92,

@@ -1,6 +1,6 @@
 {
-  "count": 26,
-  "correct": 26,
+  "count": 30,
+  "correct": 30,
   "records": [
     {
       "uid": "MEASURE",
@@ -63,6 +63,26 @@
       "supported": true
     },
     {
+      "uid": "SIM-TEST-0005",
+      "claim": "外观分类正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0005",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0005",
+      "claim": "音频原始判定正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0005",
+      "claim": "模拟 OK 建议，待人工确认",
+      "supported": true
+    },
+    {
       "uid": "SIM-TEST-0046",
       "claim": "铸件外观分类异常，具体缺陷位置无法确认",
       "supported": true
@@ -99,7 +119,7 @@
     },
     {
       "uid": "SIM-TEST-0105",
-      "claim": "模拟 OK 建议，待人工确认",
+      "claim": "音频上游拒识",
       "supported": true
     },
     {

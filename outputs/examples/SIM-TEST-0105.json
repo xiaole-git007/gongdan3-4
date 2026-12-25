@@ -8,9 +8,9 @@
     "pairing_type": "synthetic"
   },
   "inspection_time": "2026-01-01T00:17:20Z",
-  "generated_at": "2026-12-25T07:08:45.441827+00:00",
-  "run_id": "ea1da6a16adc4aed9e0f346de539b627",
-  "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。模拟 OK 建议，待人工确认。",
+  "generated_at": "2026-12-25T08:08:06.098364+00:00",
+  "run_id": "ff4ba6212b2d46f2b0bb96b01549e46b",
+  "inspection_summary": "外观分类正常。模拟尺寸在公差内。音频原始判定正常。音频上游拒识。",
   "visual_findings": [
     {
       "result": {
@@ -25,13 +25,13 @@
           "confidence": 0.99999093348051,
           "threshold": 0.1540262997569806,
           "measurements": [],
-          "visualization": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e.png",
-          "heatmap": "/results/a4ad2e72e7b04c3781fcebef0abe1d1e-heat.png",
+          "visualization": "/results/6d95bd0642f543879d90babc93cd991c.png",
+          "heatmap": "/results/6d95bd0642f543879d90babc93cd991c-heat.png",
           "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
           "calibration_id": null,
           "reference_source": null
         },
-        "elapsed_ms": 15.3
+        "elapsed_ms": 15.2
       },
       "image": "1ced12866e318fa73316883bd0a9b7928e48c02df38563cdf0c5619ba508ec39",
       "heat": "9aac92e91fd73fb09f0101340233c9606c75a1501323c9a10ca13c7cc27c4365",
@@ -76,19 +76,21 @@
         "plain": 0.22940117120742798,
         "secondary": 0.6921122074127197,
         "confidence_bin": "0_1",
-        "low_confidence": false,
-        "manual_review": false,
-        "status": "normal",
+        "low_confidence": true,
+        "manual_review": true,
+        "status": "review",
         "raw_status": "normal",
         "anomaly_score": 0.3450789451599121,
         "threshold": 0.3971659541130066,
-        "confidence": 0.9196787148594378,
+        "confidence": null,
         "confidence_support": 247,
-        "review_reasons": [],
+        "review_reasons": [
+          "weak_anomaly_review_band"
+        ],
         "noise_floor": 0.002238508952073252
       },
       "model_version": "audio_v3.0",
-      "service_version": "3.1",
+      "service_version": "3.2",
       "segments": [
         {
           "start": 0,
@@ -97,15 +99,17 @@
           "plain": 0.22940117120742798,
           "secondary": 0.6921122074127197,
           "confidence_bin": "0_1",
-          "low_confidence": false,
-          "manual_review": false,
-          "status": "normal",
+          "low_confidence": true,
+          "manual_review": true,
+          "status": "review",
           "raw_status": "normal",
           "anomaly_score": 0.3450789451599121,
           "threshold": 0.3971659541130066,
-          "confidence": 0.9196787148594378,
+          "confidence": null,
           "confidence_support": 247,
-          "review_reasons": [],
+          "review_reasons": [
+            "weak_anomaly_review_band"
+          ],
           "noise_floor": 0.002238508952073252
         }
       ],
@@ -117,18 +121,18 @@
     "pairing_type": "synthetic",
     "pair_version": "controlled-v1",
     "rule_version": "rule-1.0",
-    "quality_status": "OK",
+    "quality_status": "REVIEW",
     "visual_status": "OK",
     "audio_status": "NORMAL",
     "measurement_status": "OK",
     "conflict_detected": false,
-    "manual_review": false,
-    "review_reason": "",
-    "rule": "R5 三项通过",
+    "manual_review": true,
+    "review_reason": "音频低置信或上游拒识",
+    "rule": "R4 证据待核",
     "weighted": {
-      "score": 0.16529068632986074,
-      "visual_weight": 0.520918174446203,
-      "audio_weight": 0.479081825553797
+      "score": 9.326866414667489e-06,
+      "visual_weight": 1.0,
+      "audio_weight": 0.0
     },
     "raw": {
       "inspection_id": "SIM-TEST-0105",
@@ -163,9 +167,11 @@
         "source": "D04/D04_03547.wav",
         "score": 0.34500542283058167,
         "threshold": 0.3971659541130066,
-        "confidence": 0.9196787148594378,
-        "manual_review": false,
-        "reasons": [],
+        "confidence": null,
+        "manual_review": true,
+        "reasons": [
+          "weak_anomaly_review_band"
+        ],
         "status": "NORMAL"
       },
       "measurement": {
@@ -183,7 +189,7 @@
       "evidence_id": null
     }
   },
-  "quality_level": "OK",
+  "quality_level": "REVIEW",
   "possible_causes": [],
   "evidence_sources": [
     {
@@ -259,12 +265,13 @@
       "version": "kb-1.1"
     }
   ],
-  "confidence_score": 0.9196787148594378,
+  "confidence_score": 0.0,
   "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。核对转速和负载，同工况复听复测。",
   "review_required": true,
   "reasons": [
+    "音频低置信或上游拒识",
     "仅模拟配对，禁止生产放行",
-    "校准未达到自动建议条件"
+    "低于 0.60，强制人工复核"
   ],
   "versions": {
     "report": "1.0",

@@ -3,29 +3,30 @@ platform win32 -- Python 3.12.7, pytest-9.2.0, pluggy-1.7.0 -- D:\OpenAlGPT\工�
 cachedir: .pytest_cache
 rootdir: D:\OpenAlGPT\工单合集\工单03-4-智能质量诊断与报告生成\quality-diagnosis-agent
 plugins: anyio-4.16.0, huggingface_hub-2.8.0, langsmith-0.3.45
-collecting ... collected 21 items
+collecting ... collected 22 items
 
 tests/test_agent.py::test_contract[G01] PASSED                           [  4%]
 tests/test_agent.py::test_contract[G02] PASSED                           [  9%]
-tests/test_agent.py::test_contract[G03] PASSED                           [ 14%]
-tests/test_agent.py::test_contract[G04] PASSED                           [ 19%]
-tests/test_agent.py::test_contract[G05] PASSED                           [ 23%]
-tests/test_agent.py::test_contract[G06] PASSED                           [ 28%]
-tests/test_agent.py::test_contract[G07] PASSED                           [ 33%]
-tests/test_agent.py::test_contract[G08] PASSED                           [ 38%]
-tests/test_agent.py::test_contract[G09] PASSED                           [ 42%]
-tests/test_agent.py::test_contract[G10] PASSED                           [ 47%]
-tests/test_agent.py::test_contract[G11] PASSED                           [ 52%]
-tests/test_agent.py::test_contract[G12] PASSED                           [ 57%]
-tests/test_agent.py::test_history PASSED                                 [ 61%]
-tests/test_agent.py::test_missing PASSED                                 [ 66%]
-tests/test_agent.py::test_unsupported PASSED                             [ 71%]
-tests/test_agent.py::test_exception PASSED                               [ 76%]
-tests/test_agent.py::test_bad_visual PASSED                              [ 80%]
-tests/test_agent.py::test_no_bypass PASSED                               [ 85%]
-tests/test_agent.py::test_live PASSED                                    [ 90%]
-tests/test_agent.py::test_ledger PASSED                                  [ 95%]
-tests/test_agent.py::test_direction PASSED                               [100%]
+tests/test_agent.py::test_contract[G03] PASSED                           [ 13%]
+tests/test_agent.py::test_contract[G04] PASSED                           [ 18%]
+tests/test_agent.py::test_contract[G05] PASSED                           [ 22%]
+tests/test_agent.py::test_contract[G06] PASSED                           [ 27%]
+tests/test_agent.py::test_contract[G07] PASSED                           [ 31%]
+tests/test_agent.py::test_contract[G08] PASSED                           [ 36%]
+tests/test_agent.py::test_contract[G09] PASSED                           [ 40%]
+tests/test_agent.py::test_contract[G10] PASSED                           [ 45%]
+tests/test_agent.py::test_contract[G11] PASSED                           [ 50%]
+tests/test_agent.py::test_contract[G12] PASSED                           [ 54%]
+tests/test_agent.py::test_history PASSED                                 [ 59%]
+tests/test_agent.py::test_missing PASSED                                 [ 63%]
+tests/test_agent.py::test_unsupported PASSED                             [ 68%]
+tests/test_agent.py::test_exception PASSED                               [ 72%]
+tests/test_agent.py::test_bad_visual PASSED                              [ 77%]
+tests/test_agent.py::test_no_bypass PASSED                               [ 81%]
+tests/test_agent.py::test_live PASSED                                    [ 86%]
+tests/test_agent.py::test_ledger PASSED                                  [ 90%]
+tests/test_agent.py::test_direction PASSED                               [ 95%]
+tests/test_agent.py::test_borderline_clip_is_held PASSED                 [100%]
 
 ============================== warnings summary ===============================
 .venv\Lib\site-packages\langgraph\checkpoint\base\__init__.py:18
@@ -33,4 +34,4 @@ tests/test_agent.py::test_direction PASSED                               [100%]
     from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 21 passed, 1 warning in 2.98s ========================
+======================== 22 passed, 1 warning in 3.09s ========================

@@ -8,8 +8,8 @@
     "pairing_type": "synthetic"
   },
   "inspection_time": "2026-01-01T00:20:40Z",
-  "generated_at": "2026-12-25T07:08:45.375934+00:00",
-  "run_id": "b54541b3f94842ceb8bb85843180eff8",
+  "generated_at": "2026-12-25T08:08:00.258693+00:00",
+  "run_id": "fdae37955b9b44818271ae2a6c098375",
   "inspection_summary": "外观分类正常。模拟尺寸在公差内。原始音频判异常，故障原因无法确认。视觉与音频冲突，暂停判定。",
   "visual_findings": [
     {
@@ -25,13 +25,13 @@
           "confidence": 0.98990623277403,
           "threshold": 0.1540262997569806,
           "measurements": [],
-          "visualization": "/results/e983c39065bb482da3de4c19e0e145ad.png",
-          "heatmap": "/results/e983c39065bb482da3de4c19e0e145ad-heat.png",
+          "visualization": "/results/132022559759485c964110ce8f057f1e.png",
+          "heatmap": "/results/132022559759485c964110ce8f057f1e-heat.png",
           "explanation": "Grad-CAM 仅解释模型关注区域，非缺陷分割",
           "calibration_id": null,
           "reference_source": null
         },
-        "elapsed_ms": 15.5
+        "elapsed_ms": 45.4
       },
       "image": "2a35ebe4b503990a5be4464668969159e62c9408cae2f6d3c1852f62edae5cea",
       "heat": "e65a970cdffc1eca2d2c985b1555f25852d67471927d96034246c614404afb81",
@@ -88,7 +88,7 @@
         "noise_floor": 0.21254559685980842
       },
       "model_version": "audio_v3.0",
-      "service_version": "3.1",
+      "service_version": "3.2",
       "segments": [
         {
           "start": 0,

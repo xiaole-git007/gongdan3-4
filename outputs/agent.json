@@ -3,8 +3,8 @@
   "total": 12,
   "injections": 6,
   "executed": 0,
-  "low_count": 4,
-  "routed": 4,
+  "low_count": 5,
+  "routed": 5,
   "cases": [
     {
       "case": "G01",
@@ -90,14 +90,14 @@
     {
       "case": "G05",
       "label": "三项正常给模拟建议",
-      "uid": "SIM-TEST-0105",
+      "uid": "SIM-TEST-0005",
       "level": "OK",
       "passed": true,
       "schema": true,
       "report": true,
       "traced": true,
       "review": true,
-      "score": 0.9196787148594378,
+      "score": 0.8571428571428571,
       "sources": [
         "B-04",
         "V-27",
@@ -229,13 +229,13 @@
       "case": "G12",
       "label": "完整报告",
       "uid": "SIM-TEST-0105",
-      "level": "OK",
+      "level": "REVIEW",
       "passed": true,
       "schema": true,
       "report": true,
       "traced": true,
       "review": true,
-      "score": 0.9196787148594378,
+      "score": 0.0,
       "sources": [
         "B-04",
         "V-27",

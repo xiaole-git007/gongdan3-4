@@ -8,12 +8,14 @@
     "pairing_type": "standalone"
   },
   "inspection_time": null,
-  "generated_at": "2026-12-25T07:08:45.556203+00:00",
-  "run_id": "9e2af7deae4b475f95726764941277a5",
+  "generated_at": "2026-12-25T08:08:06.297199+00:00",
+  "run_id": "997b71ff7d0b49f58b49225695647f8d",
   "inspection_summary": "尺寸超差。证据不足，无法给出整机结论。",
   "visual_findings": [],
   "measurement_findings": [
     {
+      "calibration_proxy_mm": 0.16286401498406844,
+      "manual_review": true,
       "item": "length",
       "measured_mm": 83.67724609375,
       "reference_mm": 85.6,
