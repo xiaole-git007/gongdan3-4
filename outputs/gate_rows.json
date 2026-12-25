@@ -1,0 +1,9104 @@
+[
+  {
+    "uid": "SIM-VALID-0001",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0002",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0003",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0004",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0005",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0006",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0007",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0008",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0009",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0010",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0011",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0012",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0013",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0014",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0015",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0016",
+    "score": 0.2745055012499443,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0017",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0018",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0019",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0020",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0021",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0022",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0023",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0024",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0025",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0026",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0027",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0028",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0029",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0030",
+    "score": 0.5007229006733652,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0031",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0032",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0033",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0034",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0035",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0036",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0037",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0038",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0039",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0040",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0041",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0042",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0043",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0044",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0045",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0046",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0047",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0048",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0049",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0050",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0051",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0052",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0053",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0054",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0055",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0056",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0057",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0058",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0059",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0060",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0061",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0062",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0063",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0064",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0065",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0066",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0067",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0068",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0069",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0070",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0071",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0072",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0073",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0074",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0075",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0076",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0077",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0078",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0079",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0080",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0081",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0082",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0083",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0084",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0085",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0086",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0087",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0088",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0089",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0090",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0091",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0092",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0093",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0094",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0095",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0096",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0097",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0098",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0099",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0100",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0101",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0102",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0103",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0104",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0105",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0106",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0107",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0108",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0109",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0110",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0111",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0112",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0113",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0114",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0115",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0116",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0117",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0118",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0119",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0120",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0121",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0122",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0123",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0124",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0125",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0126",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0127",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0128",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0129",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0130",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0131",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0132",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0133",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0134",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0135",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0136",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0137",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0138",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0139",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0140",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0141",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0142",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0143",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0144",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0145",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0146",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0147",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0148",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0149",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0150",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0151",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0152",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0153",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0154",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0155",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0156",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0157",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0158",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0159",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0160",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0161",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0162",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0163",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0164",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0165",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0166",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0167",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0168",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0169",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0170",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0171",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0172",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0173",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0174",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0175",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0176",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0177",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0178",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0179",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0180",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0181",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0182",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0183",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0184",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0185",
+    "score": 0.8531110260965047,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0186",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0187",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0188",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0189",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0190",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0191",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0192",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0193",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0194",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0195",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0196",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0197",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0198",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0199",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0200",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0201",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0202",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0203",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0204",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0205",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0206",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0207",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0208",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0209",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0210",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0211",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0212",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0213",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0214",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0215",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0216",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0217",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0218",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0219",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0220",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0221",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0222",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0223",
+    "score": 0.6543374869689644,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0224",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0225",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0226",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0227",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0228",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0229",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0230",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0231",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0232",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0233",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0234",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0235",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0236",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0237",
+    "score": 0.9029453138459935,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0238",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0239",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0240",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0241",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0242",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0243",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0244",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0245",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0246",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0247",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0248",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0249",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0250",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0251",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0252",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0253",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0254",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0255",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0256",
+    "score": 0.7843682479847834,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0257",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0258",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0259",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0260",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0261",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0262",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0263",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0264",
+    "score": 0.69170555514771,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0265",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0266",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0267",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0268",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0269",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0270",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0271",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0272",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0273",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0274",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0275",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0276",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0277",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0278",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0279",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0280",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0281",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0282",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0283",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0284",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0285",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0286",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0287",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0288",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0289",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0290",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0291",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0292",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0293",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0294",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0295",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0296",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0297",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0298",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0299",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0300",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0301",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0302",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0303",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0304",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0305",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0306",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0307",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0308",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0309",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0310",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0311",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0312",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0313",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0314",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0315",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0316",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0317",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0318",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0319",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0320",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0321",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0322",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0323",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0324",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0325",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0326",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0327",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0328",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0329",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0330",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0331",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0332",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0333",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0334",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0335",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0336",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0337",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0338",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0339",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0340",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0341",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0342",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0343",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0344",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0345",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0346",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0347",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0348",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0349",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0350",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0351",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0352",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0353",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0354",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0355",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0356",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0357",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0358",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0359",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0360",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0361",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0362",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0363",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0364",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0365",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0366",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0367",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0368",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0369",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0370",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0371",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0372",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0373",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0374",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0375",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0376",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0377",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0378",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0379",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0380",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0381",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0382",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0383",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0384",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0385",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0386",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0387",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0388",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0389",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0390",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0391",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0392",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0393",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0394",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0395",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0396",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0397",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0398",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0399",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0400",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0401",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0402",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0403",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0404",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0405",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0406",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0407",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0408",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0409",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0410",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0411",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0412",
+    "score": 0.9124108708649015,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0413",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0414",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0415",
+    "score": 0.896716973079522,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0416",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0417",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0418",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0419",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0420",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0421",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0422",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0423",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0424",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0425",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0426",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0427",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0428",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0429",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0430",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0431",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0432",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0433",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0434",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0435",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0436",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0437",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0438",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0439",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0440",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0441",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0442",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0443",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0444",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0445",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0446",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0447",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0448",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0449",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0450",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0451",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0452",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0453",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0454",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0455",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0456",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0457",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0458",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0459",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0460",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0461",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0462",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0463",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0464",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0465",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0466",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0467",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0468",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0469",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0470",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0471",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0472",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0473",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0474",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0475",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0476",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0477",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0478",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0479",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0480",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0481",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0482",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0483",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0484",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0485",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0486",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0487",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0488",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0489",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0490",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0491",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0492",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0493",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0494",
+    "score": 0.9044822444245999,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0495",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0496",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0497",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0498",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0499",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0500",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0501",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0502",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0503",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0504",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0505",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0506",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0507",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0508",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0509",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0510",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0511",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0512",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0513",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0514",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0515",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0516",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0517",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0518",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0519",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0520",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0521",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0522",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0523",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0524",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0525",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0526",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0527",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0528",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0529",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0530",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0531",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0532",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0533",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0534",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0535",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0536",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0537",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0538",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0539",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0540",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0541",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0542",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0543",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0544",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0545",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0546",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0547",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0548",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0549",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0550",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0551",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0552",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0553",
+    "score": 0.7798110965739342,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0554",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0555",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0556",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0557",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0558",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0559",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0560",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0561",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0562",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0563",
+    "score": 0.8463898798102586,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0564",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0565",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0566",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0567",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0568",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0569",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0570",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0571",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0572",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0573",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0574",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0575",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0576",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0577",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0578",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0579",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0580",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0581",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0582",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0583",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0584",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0585",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0586",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0587",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0588",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0589",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0590",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0591",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0592",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0593",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0594",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0595",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0596",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0597",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0598",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0599",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0600",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0601",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0602",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0603",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0604",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0605",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0606",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0607",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0608",
+    "score": 0.191904543126575,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0609",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0610",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0611",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0612",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0613",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0614",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0615",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0616",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0617",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0618",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0619",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0620",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0621",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0622",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0623",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0624",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0625",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0626",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0627",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0628",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0629",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0630",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0631",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0632",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0633",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0634",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0635",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0636",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0637",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0638",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0639",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0640",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0641",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0642",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0643",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0644",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0645",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0646",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0647",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0648",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0649",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0650",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0651",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0652",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0653",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0654",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0655",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0656",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0657",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0658",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0659",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0660",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0661",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0662",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0663",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0664",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0665",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0666",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0667",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0668",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0669",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0670",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0671",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0672",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0673",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0674",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0675",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0676",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0677",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0678",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0679",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0680",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0681",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0682",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0683",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0684",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0685",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0686",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0687",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0688",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0689",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0690",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0691",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0692",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0693",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0694",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0695",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0696",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0697",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0698",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0699",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0700",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0701",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0702",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0703",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0704",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0705",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0706",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0707",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0708",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0709",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0710",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0711",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0712",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0713",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0714",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0715",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0716",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0717",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0718",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0719",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0720",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0721",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0722",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0723",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0724",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0725",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0726",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0727",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0728",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0729",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0730",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0731",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0732",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0733",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0734",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0735",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0736",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0737",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0738",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0739",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0740",
+    "score": 0.65,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0741",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0742",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0743",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0744",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0745",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0746",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0747",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0748",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0749",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0750",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0751",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0752",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0753",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0754",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0755",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0756",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0757",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0758",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0759",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0760",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0761",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0762",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0763",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0764",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0765",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0766",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0767",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0768",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0769",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0770",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0771",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0772",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0773",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0774",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-VALID-0775",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0776",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0777",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0778",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0779",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0780",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0781",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0782",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0783",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0784",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0785",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0786",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0787",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0788",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0789",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0790",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0791",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0792",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0793",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0794",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0795",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0796",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0797",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0798",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0799",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0800",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0801",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-VALID-0802",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0001",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0002",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0003",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0004",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0005",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0006",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0007",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0008",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0009",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0010",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0011",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0012",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0013",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0014",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0015",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0016",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0017",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0018",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0019",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0020",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0021",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0022",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0023",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0024",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0025",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0026",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0027",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0028",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0029",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0030",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0031",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0032",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0033",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0034",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0035",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0036",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0037",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0038",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0039",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0040",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0041",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0042",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0043",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0044",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0045",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0046",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0047",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0048",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0049",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0050",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0051",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0052",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0053",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0054",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0055",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0056",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0057",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0058",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0059",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0060",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0061",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0062",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0063",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0064",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0065",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0066",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0067",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0068",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0069",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0070",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0071",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0072",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0073",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0074",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0075",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0076",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0077",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0078",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0079",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0080",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0081",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0082",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0083",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0084",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0085",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0086",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0087",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0088",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0089",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0090",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0091",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0092",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0093",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0094",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0095",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0096",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0097",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0098",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0099",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0100",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0101",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0102",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0103",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0104",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0105",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0106",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0107",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0108",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0109",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0110",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0111",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0112",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0113",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0114",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0115",
+    "score": 0.29641878689997203,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0116",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0117",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0118",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0119",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0120",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0121",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0122",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0123",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0124",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0125",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0126",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0127",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0128",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0129",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0130",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0131",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0132",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0133",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0134",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0135",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0136",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0137",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0138",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0139",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0140",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0141",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0142",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0143",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0144",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0145",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0146",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0147",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0148",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0149",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0150",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0151",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0152",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0153",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0154",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0155",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0156",
+    "score": 0.9196787148594378,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0157",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0158",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0159",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0160",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0161",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0162",
+    "score": 0.47442742119185416,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0163",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0164",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0165",
+    "score": 0.1962028720168041,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0166",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0167",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0168",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0169",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0170",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0171",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0172",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0173",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0174",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0175",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0176",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0177",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0178",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0179",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0180",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0181",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0182",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0183",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0184",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0185",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0186",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0187",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0188",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0189",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0190",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0191",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0192",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0193",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0194",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0195",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0196",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0197",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0198",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0199",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0200",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0201",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0202",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0203",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0204",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0205",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0206",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0207",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0208",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0209",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0210",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0211",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0212",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0213",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0214",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0215",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0216",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0217",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0218",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0219",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0220",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0221",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0222",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0223",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0224",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0225",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0226",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0227",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0228",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0229",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0230",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0231",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0232",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0233",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0234",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0235",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0236",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0237",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0238",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0239",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0240",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0241",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0242",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0243",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0244",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0245",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0246",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0247",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0248",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0249",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0250",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0251",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0252",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0253",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0254",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0255",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0256",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0257",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0258",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0259",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0260",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0261",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0262",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0263",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0264",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0265",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0266",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0267",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0268",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0269",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0270",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0271",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0272",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0273",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0274",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0275",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0276",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0277",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0278",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0279",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0280",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0281",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0282",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0283",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0284",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0285",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0286",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0287",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0288",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0289",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0290",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0291",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0292",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0293",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0294",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0295",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0296",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0297",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0298",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0299",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0300",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0301",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0302",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0303",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0304",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0305",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0306",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0307",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0308",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0309",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0310",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0311",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0312",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0313",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0314",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0315",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0316",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0317",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0318",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0319",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0320",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0321",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0322",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0323",
+    "score": 0.19982053459638294,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0324",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0325",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0326",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0327",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0328",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0329",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0330",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0331",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0332",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0333",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0334",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0335",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0336",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0337",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0338",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0339",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0340",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0341",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0342",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0343",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0344",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0345",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0346",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0347",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0348",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0349",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0350",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0351",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0352",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0353",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0354",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0355",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0356",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0357",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0358",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0359",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0360",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0361",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0362",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0363",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0364",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0365",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0366",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0367",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0368",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0369",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0370",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0371",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0372",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0373",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0374",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0375",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0376",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0377",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0378",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0379",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0380",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0381",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0382",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0383",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0384",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0385",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0386",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0387",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0388",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0389",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0390",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0391",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0392",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0393",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0394",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0395",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0396",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0397",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0398",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0399",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0400",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0401",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0402",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0403",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0404",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0405",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0406",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0407",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0408",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0409",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0410",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0411",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0412",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0413",
+    "score": 0.23612560218075215,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0414",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0415",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0416",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0417",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0418",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0419",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0420",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0421",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0422",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0423",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0424",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0425",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0426",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0427",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0428",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0429",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0430",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0431",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0432",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0433",
+    "score": 0.47268572020045974,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0434",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0435",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0436",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0437",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0438",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0439",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0440",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0441",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0442",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0443",
+    "score": 0.7098015712111455,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0444",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0445",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0446",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0447",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0448",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0449",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0450",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0451",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0452",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0453",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0454",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0455",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0456",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0457",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0458",
+    "score": 0.65,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0459",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0460",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0461",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0462",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0463",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0464",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0465",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0466",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0467",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0468",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0469",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0470",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0471",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0472",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0473",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0474",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0475",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0476",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0477",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0478",
+    "score": 0,
+    "eligible": false,
+    "correct": false
+  },
+  {
+    "uid": "SIM-TEST-0479",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0480",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0481",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0482",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0483",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0484",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0485",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0486",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0487",
+    "score": 0.7559424520393044,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0488",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0489",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0490",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0491",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0492",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0493",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0494",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0495",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0496",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0497",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0498",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0499",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0500",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0501",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0502",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0503",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0504",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0505",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0506",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0507",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0508",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0509",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0510",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0511",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0512",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0513",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0514",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0515",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0516",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0517",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0518",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0519",
+    "score": 0.8571428571428571,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0520",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0521",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0522",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0523",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0524",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0525",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0526",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0527",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0528",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0529",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0530",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0531",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0532",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0533",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0534",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0535",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0536",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0537",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0538",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0539",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0540",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0541",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0542",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0543",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0544",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0545",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0546",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0547",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0548",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0549",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0550",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0551",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0552",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0553",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0554",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0555",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0556",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0557",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0558",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0559",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0560",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0561",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0562",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0563",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0564",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0565",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0566",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0567",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0568",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0569",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0570",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0571",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0572",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0573",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0574",
+    "score": 0.7482995407994563,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0575",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0576",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0577",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0578",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0579",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0580",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0581",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0582",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0583",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0584",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0585",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0586",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0587",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0588",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0589",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0590",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0591",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0592",
+    "score": 0.65,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0593",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0594",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0595",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0596",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0597",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0598",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0599",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0600",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0601",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0602",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0603",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0604",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0605",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0606",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0607",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0608",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0609",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0610",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0611",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0612",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0613",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0614",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0615",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0616",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0617",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0618",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0619",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0620",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0621",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0622",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0623",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0624",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0625",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0626",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0627",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0628",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0629",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0630",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0631",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0632",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0633",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0634",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0635",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0636",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0637",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0638",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0639",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0640",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0641",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0642",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0643",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0644",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0645",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0646",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0647",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0648",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0649",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0650",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0651",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0652",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0653",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0654",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0655",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0656",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0657",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0658",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0659",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0660",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0661",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0662",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0663",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0664",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0665",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0666",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0667",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0668",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0669",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0670",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0671",
+    "score": 0.4022152245124706,
+    "eligible": true,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0672",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0673",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0674",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0675",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0676",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0677",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0678",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0679",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0680",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0681",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0682",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0683",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0684",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0685",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0686",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0687",
+    "score": 0.9196787148594378,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0688",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0689",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0690",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0691",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0692",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0693",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0694",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0695",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0696",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0697",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0698",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0699",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0700",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0701",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0702",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0703",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0704",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0705",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0706",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0707",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0708",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0709",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0710",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0711",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0712",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0713",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0714",
+    "score": 0,
+    "eligible": false,
+    "correct": true
+  },
+  {
+    "uid": "SIM-TEST-0715",
+    "score": 0.8571428571428571,
+    "eligible": false,
+    "correct": true
+  }
+]
