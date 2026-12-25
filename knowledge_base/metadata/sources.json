@@ -1,0 +1,38 @@
+{
+  "B": {
+    "title": "01 · 质检业务与工位规则",
+    "path": "src/content.json",
+    "git": "81250050ad0f02c7a304fd76a5ba1c814c77064f",
+    "sha256": "379657c8cece0f8deb5383596586e8cc4f1545d480346f253da0177d4083c587"
+  },
+  "V": {
+    "title": "03-1 · 视觉算法实测报告",
+    "path": "docs/评测与误判分析.md",
+    "git": "9de91ceac6bce24e7ffcbdb3cdad4c690fff9c39",
+    "sha256": "7dee3e0773535679760f27135c58393d67767922da7b5f6c541ac320748e28fb"
+  },
+  "M": {
+    "title": "03-1 · 公开实拍验证",
+    "path": "docs/实拍数据.md",
+    "git": "9de91ceac6bce24e7ffcbdb3cdad4c690fff9c39",
+    "sha256": "fafc0f2b6ef7111a29a9647b2b810fe7886eb58a5d641eea37b968c4f96a68d0"
+  },
+  "A": {
+    "title": "03-2 · 水泵声音检测接口",
+    "path": "docs/API.md",
+    "git": "6e539869222bfa60fa567e7bc692cb9adc5cb00c",
+    "sha256": "0fc1a146f25f37f6399945e4397831832a03bc63ccae0531d899d90296e671b8"
+  },
+  "F": {
+    "title": "03-3 · 融合规则手册",
+    "path": "docs/API.md",
+    "git": "ff07bf7911c2998ff2cf56653f223acf87630d5d",
+    "sha256": "684f154fc8fc36951f5888d373d424dcf89bece37b526aa3d2b9c255850c1ca3"
+  },
+  "C": {
+    "title": "03-3 · 模拟案例分析",
+    "path": "docs/评估报告.md",
+    "git": "ff07bf7911c2998ff2cf56653f223acf87630d5d",
+    "sha256": "22ee530d81f094c4e58eb80bee8d7fae7ade91ba77e63685948b4bbe88a3d61b"
+  }
+}
