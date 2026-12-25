@@ -100,6 +100,7 @@ def assess(s):
         and not f["conflict_detected"]
         and score >= 0.8
         and refs
+        and obs.get("comparison") == "方向一致"
         and not s["errors"]
     ):
         level = "OK"

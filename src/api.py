@@ -23,7 +23,7 @@ async def startup(app):
     yield
 
 
-app = FastAPI(title="质检实验室 · 诊断与报告", version="1.0", lifespan=startup)
+app = FastAPI(title="质检实验室 · 诊断与报告", version="1.1", lifespan=startup)
 
 
 @app.exception_handler(KeyError)
@@ -162,6 +162,52 @@ def evaluation():
         for k in ["calibration", "rag", "agent"]
         if Path("outputs/" + k + ".json").exists()
     }
+
+
+@app.get("/api/ledger.csv")
+def ledger():
+    """导出所有运行及历次复核，未填写时保留空列。"""
+    import csv, io
+
+    stream = io.StringIO(newline="")
+    out = csv.writer(stream)
+    out.writerow(
+        [
+            "任务",
+            "运行编号",
+            "生成时间",
+            "诊断",
+            "综合指标",
+            "冲突",
+            "修订号",
+            "复核时间",
+            "复核人",
+            "意见",
+            "依据",
+        ]
+    )
+
+    def safe(value):
+        if isinstance(value, str) and value.lstrip().startswith(("=", "+", "-", "@")):
+            return "'" + value
+        return value
+
+    with archive.connection() as c:
+        for row in c.execute(
+            """SELECT uid,p.run,json_extract(body,'$.generated_at'),json_extract(body,'$.quality_level'),
+            json_extract(body,'$.confidence_score'),coalesce(json_extract(body,'$.fusion_result.conflict_detected'),0),
+            revision,stamp,reviewer,conclusion,opinion FROM reports p LEFT JOIN reviews r ON p.run=r.run
+            ORDER BY p.rowid DESC,revision"""
+        ):
+            out.writerow(map(safe, row))
+    return Response(
+        stream.getvalue().encode("utf-8-sig"),
+        media_type="text/csv",
+        headers={
+            "Content-Disposition": "attachment; filename=reviews.csv",
+            "Cache-Control": "no-store",
+        },
+    )
 
 
 app.mount("/", StaticFiles(directory="web", html=True))

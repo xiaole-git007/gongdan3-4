@@ -8,6 +8,12 @@ def html(x):
     r = Report.model_validate(x).model_dump()
 
     def e(v):
+        if isinstance(v, list):
+            return "<br>".join(e(i) for i in v) or "无"
+        if isinstance(v, dict):
+            return " · ".join(e(k) + " " + e(i) for k, i in v.items())
+        if isinstance(v, bool):
+            return "是" if v else "否"
         return escape(str(v)) if v is not None else "未提供"
 
     def block(title, text):
@@ -71,7 +77,9 @@ def html(x):
                 "来源": d["source"],
                 "测量编号": d["result_id"],
                 "读数 mm": d["measured_mm"],
-                "闭区间 mm": [d["tolerance_min_mm"], d["tolerance_max_mm"]],
+                "闭区间 mm": str(d["tolerance_min_mm"])
+                + " 至 "
+                + str(d["tolerance_max_mm"]),
                 "结论": (
                     "范围内"
                     if d["tolerance_min_mm"]
@@ -83,9 +91,19 @@ def html(x):
         )
     f = r["fusion_result"]
     h = (
-        """<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>质检诊断报告</title><style>body{max-width:900px;margin:4% auto;padding:0 4%;font:15px/1.85 "Microsoft YaHei",sans-serif;color:#193347;overflow-wrap:anywhere}h1{border-top:6px solid #087e78;padding-top:16px}h2{color:#087e78;font-size:18px;border-bottom:1px solid #dae3ed}img{width:41%;margin:2%}section{break-inside:avoid}small{color:#61798b}article{padding:15px;background:#eef8f7}@media print{audio{display:none}body{font-size:11pt}}</style><body><small>工单 03-4　/　教学验证　·　不具备生产放行效力</small><h1>质量诊断报告　"""
+        """<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>质检诊断报告</title><style>body{max-width:900px;margin:4% auto;padding:0 4%;font:15px/1.85 "Microsoft YaHei",sans-serif;color:#193347;overflow-wrap:anywhere}h1{border-top:6px solid #087e78;padding-top:16px}h2{color:#087e78;font-size:18px;border-bottom:1px solid #dae3ed}img{width:41%;margin:2%}section{margin:22px 0}section div{padding:5px 8px;border-bottom:1px solid #edf2f5}section div b{display:inline-block;min-width:155px;color:#48647a}article,section div{break-inside:avoid}h2{break-after:avoid}aside{padding:18px;background:#eaf6f5;border-left:4px solid teal}small{color:#61798b}article{padding:15px;background:#eef8f7}@media print{audio{display:none}body{font-size:11pt}}</style><body><small>工单 03-4　/　教学验证　·　不具备生产放行效力</small><h1>质量诊断报告　"""
         + e(r["quality_level"])
-        + "</h1>"
+        + "</h1><aside><b>"
+        + e(r["inspection_id"])
+        + "　·　融合原判 "
+        + e(f.get("quality_status") or "未融合")
+        + "　·　复核记录 "
+        + str(len(r["review_history"]))
+        + " 条</b><br>"
+        + e(r["inspection_summary"])
+        + "<br>"
+        + e(r["handling_suggestion"])
+        + "</aside>"
     )
     h += block(
         "01　产品与任务",
@@ -125,6 +143,7 @@ def html(x):
             {
                 "诊断摘要": r["inspection_summary"],
                 "综合置信指标（非概率）": r["confidence_score"],
+                "指标口径": "复算一致、尺寸与必要规则齐全时取融合输入中视觉和音频置信度的较小值，缺值或条件不足记零。低于 0.60 强制复核，自动建议关闭。",
                 "门控": r["reasons"],
                 "待核原因假设": [
                     c["hypothesis"] + " [" + c["citation"] + "]"

@@ -95,3 +95,25 @@ def test_live(client):
         x["audio_findings"][0]["sample_id"]
         == x["fusion_result"]["raw"]["audio"]["result_id"]
     )
+
+
+def test_ledger(client):
+    import csv, io
+
+    rows = client.get("/api/cases").json()["runs"]
+    rid = rows[0]["run"]
+    assert rows[0]["revisions"] == 0
+    form = dict(reviewer="TEST", conclusion="复测", revision=0, opinion="=样例,一")
+    assert client.post("/api/review/" + rid, json=form).is_success
+    assert client.get("/api/cases").json()["runs"][0]["revisions"] == 1
+    result = client.get("/api/ledger.csv")
+    records = list(csv.reader(io.StringIO(result.content.decode("utf-8-sig"))))
+    assert len(records) == 1 + len(rows)
+    assert records[1][1] == rid and records[1][-1] == "'=样例,一"
+    assert records[2][-1] == ""
+
+
+def test_direction(monkeypatch):
+    monkeypatch.setattr(vlm, "interpret", lambda v: dict(comparison="无法确认"))
+    result = diagnose(Job(inspection_id="SIM-TEST-0105"))
+    assert result["quality_level"] == "REVIEW" and result["review_required"]

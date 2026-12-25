@@ -52,7 +52,12 @@ def runs():
         return [
             dict(x)
             for x in c.execute(
-                'SELECT run,uid,json_extract(body,"$.generated_at") AS stamp FROM reports ORDER BY rowid DESC'
+                """SELECT run,uid,json_extract(body,'$.generated_at') AS stamp,
+ json_extract(body,'$.quality_level') AS level,
+ json_extract(body,'$.confidence_score') AS score,
+ coalesce(json_extract(body,'$.fusion_result.conflict_detected'),0) AS conflict,
+ (SELECT count(*) FROM reviews WHERE reviews.run=reports.run) AS revisions
+ FROM reports ORDER BY rowid DESC"""
             )
         ]
 

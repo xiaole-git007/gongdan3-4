@@ -1,4 +1,4 @@
-# 诊断 API · 1.0
+# 诊断 API · 1.1
 
 本机地址 http://127.0.0.1:8344 ，OpenAPI 位于 /openapi.json，交互文档位于 /docs。仅供单机教学。复核人由操作者自行填入，不具备身份认证或电子签名效力。
 
@@ -11,7 +11,8 @@ Invoke-WebRequest "$api/download/$($r.run_id)/html" -OutFile report.html
 
 |方法和路径|用途|
 |---|---|
-|GET /api/cases|案例名称和全部运行 ID|
+|GET /api/cases|按入库倒序返回各运行的 uid、run、stamp、level、score、conflict 和 revisions。工作台每个 uid 仅计首条。指标低于 0.60 包含证据不足置零。|
+|GET /api/ledger.csv|带 UTF-8 BOM 的全版本台账。每个修订一行，无复核的运行保留空列。导出含填写人和意见，仅供授权人员核对。|
 |POST /api/diagnose|inspection_id 为已登记 SIM-TEST-四位数字或 MEASURE、MISSING、UNKNOWN。live 默认 false，用本地示例。true 调用上游，视觉描述可复用相同图像和提示的已校验结果。note 不进入模型或业务逻辑|
 |GET /api/report/{rid}|已验证诊断及复核历史，结构见 schemas/diagnosis.json|
 |GET /api/download/{rid}/{kind}|html 或 json|
