@@ -1,0 +1,13 @@
+{
+  "vlm": "qwen3-vl:2b",
+  "embed": "qwen3-embedding:0.6b",
+  "ollama": "http://127.0.0.1:11434/api/",
+  "visual": "http://127.0.0.1:8311",
+  "audio": "http://127.0.0.1:8326",
+  "fusion": "http://127.0.0.1:8333/api/v1",
+  "kb": "kb-1.0",
+  "workflow": "graph-1.0",
+  "report": "1.0",
+  "prompt": "vision-1.0",
+  "floor": 0.6
+}

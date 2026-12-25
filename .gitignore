@@ -1,0 +1,12 @@
+.venv/
+local/
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
+*.sqlite*
+*.env
+*.wav
+*.png
+*.jpg
+!docs/*.jpg
