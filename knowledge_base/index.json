@@ -1,0 +1,11 @@
+{
+  "model": "qwen3-embedding:0.6b",
+  "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "version": "kb-1.0",
+  "shape": [
+    39,
+    1024
+  ],
+  "source_hash": "e96b37888cf330b7138773c943f170148d27ada8471ec8f3975e48640bcc8477",
+  "vectors_hash": "367db5eb3a46aaff618cdd1300434ba45a18ed4ce45807ae3e6a7276cf7c3087"
+}
