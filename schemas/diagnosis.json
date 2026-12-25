@@ -1,0 +1,268 @@
+{
+  "$defs": {
+    "Cause": {
+      "additionalProperties": false,
+      "properties": {
+        "hypothesis": {
+          "title": "Hypothesis",
+          "type": "string"
+        },
+        "citation": {
+          "title": "Citation",
+          "type": "string"
+        },
+        "observed": {
+          "title": "Observed",
+          "type": "string"
+        }
+      },
+      "required": [
+        "hypothesis",
+        "citation",
+        "observed"
+      ],
+      "title": "Cause",
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "location": {
+          "title": "Location",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "doc": {
+          "title": "Doc",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "section",
+        "location",
+        "text",
+        "doc",
+        "version"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Product": {
+      "additionalProperties": false,
+      "properties": {
+        "product_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Product Id"
+        },
+        "product_model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Product Model"
+        },
+        "product_type": {
+          "title": "Product Type",
+          "type": "string"
+        },
+        "batch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Batch Id"
+        },
+        "pairing_type": {
+          "enum": [
+            "synthetic",
+            "standalone",
+            "incomplete"
+          ],
+          "title": "Pairing Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "product_id",
+        "product_model",
+        "product_type",
+        "batch_id",
+        "pairing_type"
+      ],
+      "title": "Product",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "inspection_id": {
+      "title": "Inspection Id",
+      "type": "string"
+    },
+    "product_info": {
+      "$ref": "#/$defs/Product"
+    },
+    "inspection_time": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Inspection Time"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "inspection_summary": {
+      "title": "Inspection Summary",
+      "type": "string"
+    },
+    "visual_findings": {
+      "items": {
+        "type": "object"
+      },
+      "title": "Visual Findings",
+      "type": "array"
+    },
+    "measurement_findings": {
+      "items": {
+        "type": "object"
+      },
+      "title": "Measurement Findings",
+      "type": "array"
+    },
+    "audio_findings": {
+      "items": {
+        "type": "object"
+      },
+      "title": "Audio Findings",
+      "type": "array"
+    },
+    "fusion_result": {
+      "title": "Fusion Result",
+      "type": "object"
+    },
+    "quality_level": {
+      "enum": [
+        "OK",
+        "NG",
+        "REVIEW"
+      ],
+      "title": "Quality Level",
+      "type": "string"
+    },
+    "possible_causes": {
+      "items": {
+        "$ref": "#/$defs/Cause"
+      },
+      "title": "Possible Causes",
+      "type": "array"
+    },
+    "evidence_sources": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Evidence Sources",
+      "type": "array"
+    },
+    "confidence_score": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence Score",
+      "type": "number"
+    },
+    "handling_suggestion": {
+      "title": "Handling Suggestion",
+      "type": "string"
+    },
+    "review_required": {
+      "title": "Review Required",
+      "type": "boolean"
+    },
+    "reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Reasons",
+      "type": "array"
+    },
+    "versions": {
+      "title": "Versions",
+      "type": "object"
+    },
+    "review_history": {
+      "items": {
+        "type": "object"
+      },
+      "title": "Review History",
+      "type": "array"
+    }
+  },
+  "required": [
+    "inspection_id",
+    "product_info",
+    "inspection_time",
+    "generated_at",
+    "run_id",
+    "inspection_summary",
+    "visual_findings",
+    "measurement_findings",
+    "audio_findings",
+    "fusion_result",
+    "quality_level",
+    "possible_causes",
+    "evidence_sources",
+    "confidence_score",
+    "handling_suggestion",
+    "review_required",
+    "reasons",
+    "versions",
+    "review_history"
+  ],
+  "title": "Report",
+  "type": "object"
+}
