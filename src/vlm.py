@@ -27,6 +27,7 @@ def interpret(cam):
         res={k:res[k] for k in ['response','model','created_at']}
     obs=Observation.model_validate_json(res['response'].strip().removeprefix('`json').removesuffix('`').strip())
     if not cached:write(path,res)
+    if obs.appearance in ('未见明显异常','无法确认'):obs.location='无法确认'
     uncertain=obs.appearance=='无法确认' or obs.location=='无法确认' and obs.appearance!='未见明显异常'
     status='无法确认' if uncertain else '方向一致' if (cv['status']=='OK')==(obs.appearance=='未见明显异常') else '需核对'
     return dict(**obs.model_dump(),comparison=status,model=res['model'],time=res['created_at'],key=key,prompt=cfg['prompt'],cached=cached,context=context)

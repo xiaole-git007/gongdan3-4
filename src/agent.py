@@ -6,8 +6,9 @@ from jsonschema import validate
 def retrieval(s):
     queries=[]
     if s.get('visual'):queries+=['叶轮不良 铸造或加工异常 不能推定裂纹位置','D03 铸件分类阈值']
+    if s.get('measurement') and s['job']['inspection_id']!='MEASURE':queries+=['模拟配对边界 真实同步']
     if s.get('measurement'):queries+=['实拍尺寸教学公差与测量限制' if s['job']['inspection_id']=='MEASURE' else '模拟配对的固定尺寸']
-    if s.get('audio'):queries+=['水泵异常 同工况评分 复测及拆检','音频异常分数阈值','公开水泵异常标签不能直接用作故障根因']
+    if s.get('audio'):queries+=['水泵异常怎样复测定因','音频异常分数阈值','公开水泵异常标签不能直接用作故障根因']
     if s.get('fusion'):queries+=['融合判定与冲突 R1 关键尺寸超差']
     if not queries:queries=['未收录的耐辐照真空阀门型号 ZRX987 的军用标准'] if s['job']['inspection_id']=='UNKNOWN' else ['低置信或未裁决冲突转 REVIEW 缺站']
     hits={}

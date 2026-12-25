@@ -8,8 +8,8 @@
     "pairing_type": "standalone"
   },
   "inspection_time": null,
-  "generated_at": "2026-12-25T07:02:58.840700+00:00",
-  "run_id": "e4b2052f418c444bbda9d87cc75b2f20",
+  "generated_at": "2026-12-25T07:03:28.394084+00:00",
+  "run_id": "f034bdac026b4bc19163bc41ac7fe567",
   "inspection_summary": "尺寸超差。证据不足，无法给出整机结论。",
   "visual_findings": [],
   "measurement_findings": [

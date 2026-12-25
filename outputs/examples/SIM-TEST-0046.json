@@ -8,8 +8,8 @@
     "pairing_type": "synthetic"
   },
   "inspection_time": "2026-01-01T00:07:30Z",
-  "generated_at": "2026-12-25T07:02:58.759092+00:00",
-  "run_id": "67bcb576477346a7be02f38562c8a969",
+  "generated_at": "2026-12-25T07:03:28.319098+00:00",
+  "run_id": "fb1f842739f246cb9be3fdc7533295dd",
   "inspection_summary": "铸件外观分类异常，具体缺陷位置无法确认。模拟尺寸在公差内。原始音频判异常，故障原因无法确认。",
   "visual_findings": [
     {
@@ -38,13 +38,13 @@
       "vlm": {
         "shape": "圆形构件",
         "appearance": "未见明显异常",
-        "location": "左侧",
+        "location": "无法确认",
         "comparison": "需核对",
         "model": "qwen3-vl:2b",
         "time": "2026-12-25T07:02:58.7517626Z",
         "key": "9a8409c7092a7e4a657efc3a6a594ae1a6e1e35b76ef80aec31894979210f75b",
         "prompt": "vision-1.0",
-        "cached": false,
+        "cached": true,
         "context": {
           "task": "visual_inspection",
           "sample": "D03_00046",
@@ -211,6 +211,15 @@
       "version": "kb-1.0"
     },
     {
+      "id": "C-37",
+      "title": "03-3 · 模拟案例分析",
+      "section": "模拟配对边界",
+      "location": "L4-L4",
+      "text": "本轮验证接口、规则、冲突处理和模拟配对训练流程。可核实的同产品同步事件为 0，真实效果、真实 M01 及产线放行能力均未验证。D03 是铸件，D04 是水泵，不能据此说明两者共同描述某台设备。上游模型冻结，本轮重新训练投影和三个分类头。",
+      "doc": "C",
+      "version": "kb-1.0"
+    },
+    {
       "id": "C-38",
       "title": "03-3 · 模拟案例分析",
       "section": "固定模拟尺寸",
@@ -220,11 +229,11 @@
       "version": "kb-1.0"
     },
     {
-      "id": "B-23",
+      "id": "B-13",
       "title": "01 · 质检业务与工位规则",
       "section": "尺寸超差与声音异常",
-      "location": "/3/items/6",
-      "text": "!削波、静音、采集丢帧或工况未知均标为无效输入，重新采集。公开水泵异常标签不能直接用作故障根因。",
+      "location": "/3/items/5/4",
+      "text": "A04 水泵异常／失衡嫌疑 ｜ 稳态比听、检查转速 ｜ 同工况评分，高分锁件，复测及拆检后定因 ｜ 转速、负载、音段与工单",
       "doc": "B",
       "version": "kb-1.0"
     },
@@ -238,6 +247,15 @@
       "version": "kb-1.0"
     },
     {
+      "id": "B-23",
+      "title": "01 · 质检业务与工位规则",
+      "section": "尺寸超差与声音异常",
+      "location": "/3/items/6",
+      "text": "!削波、静音、采集丢帧或工况未知均标为无效输入，重新采集。公开水泵异常标签不能直接用作故障根因。",
+      "doc": "B",
+      "version": "kb-1.0"
+    },
+    {
       "id": "F-36",
       "title": "03-3 · 融合规则手册",
       "section": "融合判定与冲突",
@@ -248,7 +266,7 @@
     }
   ],
   "confidence_score": 0.65,
-  "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。",
+  "handling_suggestion": "人工核验原始证据和适用的已批准规范。比对叶轮样板并核对原图。核对转速和负载，同工况复听复测。",
   "review_required": true,
   "reasons": [
     "视觉辅助解释须核对",

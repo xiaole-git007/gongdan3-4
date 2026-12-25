@@ -17,7 +17,7 @@ def evaluate(split):
 valid=evaluate('valid')
 def stats(rs,t):
     subset=[x for x in rs if x['eligible'] and x['score']>=t]
-    return dict(t=t,n=len(subset),coverage=len(subset)/len(rs),correct=sum(x['correct'] for x in subset),accuracy=sum(x['correct'] for x in subset)/max(1,len(subset)))
+    return dict(t=t,n=len(subset),coverage=len(subset)/len(rs),correct=sum(x['correct'] for x in subset),accuracy=sum(x['correct'] for x in subset)/len(subset) if subset else None)
 grid=[stats(valid,i/100) for i in range(80,101)]
 candidates=[x for x in grid if x['n']>=30 and x['accuracy']>=.95]
 best=min(candidates,key=lambda x:(-x['n'],x['t'])) if candidates else None
