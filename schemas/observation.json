@@ -1,0 +1,46 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "shape": {
+      "enum": [
+        "圆形构件",
+        "非圆形构件",
+        "无法确认"
+      ],
+      "title": "Shape",
+      "type": "string"
+    },
+    "appearance": {
+      "enum": [
+        "局部明暗差异",
+        "边缘轮廓不规则",
+        "表面纹理不均",
+        "未见明显异常",
+        "无法确认"
+      ],
+      "title": "Appearance",
+      "type": "string"
+    },
+    "location": {
+      "enum": [
+        "中央",
+        "上方",
+        "下方",
+        "左侧",
+        "右侧",
+        "外缘",
+        "多处",
+        "无法确认"
+      ],
+      "title": "Location",
+      "type": "string"
+    }
+  },
+  "required": [
+    "shape",
+    "appearance",
+    "location"
+  ],
+  "title": "Observation",
+  "type": "object"
+}
