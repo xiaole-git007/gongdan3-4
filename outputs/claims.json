@@ -1,0 +1,136 @@
+{
+  "count": 26,
+  "correct": 26,
+  "records": [
+    {
+      "uid": "MEASURE",
+      "claim": "尺寸超差",
+      "supported": true
+    },
+    {
+      "uid": "MEASURE",
+      "claim": "证据不足，无法给出整机结论",
+      "supported": true
+    },
+    {
+      "uid": "MISSING",
+      "claim": "证据不足，无法给出整机结论",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0001",
+      "claim": "外观分类正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0001",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0001",
+      "claim": "音频原始判定正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0001",
+      "claim": "音频上游拒识",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0002",
+      "claim": "铸件外观分类异常，具体缺陷位置无法确认",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0002",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0002",
+      "claim": "音频原始判定正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0002",
+      "claim": "视觉与音频冲突，保持原拦截并复核",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0002",
+      "claim": "铸造或加工异常仅为排查方向，需核对样板",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0046",
+      "claim": "铸件外观分类异常，具体缺陷位置无法确认",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0046",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0046",
+      "claim": "原始音频判异常，故障原因无法确认",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0046",
+      "claim": "铸造或加工异常仅为排查方向，需核对样板",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0105",
+      "claim": "外观分类正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0105",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0105",
+      "claim": "音频原始判定正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0105",
+      "claim": "模拟 OK 建议，待人工确认",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0125",
+      "claim": "外观分类正常",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0125",
+      "claim": "模拟尺寸在公差内",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0125",
+      "claim": "原始音频判异常，故障原因无法确认",
+      "supported": true
+    },
+    {
+      "uid": "SIM-TEST-0125",
+      "claim": "视觉与音频冲突，暂停判定",
+      "supported": true
+    },
+    {
+      "uid": "UNKNOWN",
+      "claim": "知识不足",
+      "supported": true
+    },
+    {
+      "uid": "UNKNOWN",
+      "claim": "证据不足，无法给出整机结论",
+      "supported": true
+    }
+  ]
+}
